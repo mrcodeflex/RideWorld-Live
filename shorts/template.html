@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Shorts end card</title>
+<!-- Vertical 9:16 (720x1280) end card. cutter.py screenshots this page with headless Chrome and adds it as the last 3 sec of every Short.
+     Params: ?l1=SUBSCRIBE&l2=NEXT LIVE COMING SOON   (no date, no time, no city on purpose) -->
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:720px;height:1280px;overflow:hidden;font-family:'DejaVu Sans',Arial,sans-serif;color:#fff}
+body{background:radial-gradient(circle at 50% 38%,#26305a,#0a0d1c 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.logo{width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,#ffc107,#c77800);display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:900;color:#111;box-shadow:0 0 70px #ffc10788}
+h1{font-size:92px;letter-spacing:6px;margin:46px 0 10px}
+.btn{background:#e62117;padding:20px 54px;font-size:50px;font-weight:900;letter-spacing:4px;border-radius:8px;margin:20px 0}
+p{font-size:38px;letter-spacing:4px;color:#ffc107;margin:12px 40px}
+small{position:absolute;bottom:60px;font-size:30px;opacity:.8}
+</style></head><body>
+<div class="logo">RW</div>
+<h1 id="l1">SUBSCRIBE</h1>
+<div class="btn">&#9654; RIDEWORLD LIVE</div>
+<p id="l2">NEXT LIVE COMING SOON</p>
+<small>LIKE &bull; COMMENT &bull; SHARE</small>
+<script>
+const q=new URLSearchParams(location.search);
+if(q.get('l1'))document.getElementById('l1').textContent=q.get('l1');
+if(q.get('l2'))document.getElementById('l2').textContent=q.get('l2');
+</script></body></html>

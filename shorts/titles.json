@@ -1,0 +1,48 @@
+{
+  "_help": "Placeholders: {game} {city} {topic}. Keep every Short title under 100 characters including #Shorts.",
+  "common_tags": ["RideWorldLive", "shorts", "gaming", "3d game", "live stream", "bike game", "city ride", "bangla gaming"],
+  "hashtags": "#Shorts #RideWorldLive #Gaming",
+  "shorts": {
+    "best_moment": {
+      "titles": [
+        "Wait for it... {game} in {city} #Shorts",
+        "That moment in {city} was INSANE #Shorts",
+        "Did that really happen? {game} #Shorts"
+      ],
+      "description": "Best moment from our {game} live in {city}!\nWatch the full live on the channel. Like, comment, share and subscribe!"
+    },
+    "trending_talk": {
+      "titles": [
+        "Trending today: {topic} #Shorts",
+        "Everyone is talking about this! #Shorts",
+        "{topic} - what do you think? #Shorts"
+      ],
+      "description": "Our avatar talks about today's trending topic: {topic}.\nTell us your opinion in the comments!"
+    },
+    "glitch_moment": {
+      "titles": [
+        "Wait... what just happened? #Shorts",
+        "The avatar left the game for a second #Shorts",
+        "Funny break during {game} live #Shorts"
+      ],
+      "description": "A funny little break during our {game} live in {city}.\nSubscribe for more!"
+    },
+    "city_beauty": {
+      "titles": [
+        "{city} looks beautiful in 3D #Shorts",
+        "Riding through {city} #Shorts",
+        "Relaxing {city} ride #Shorts"
+      ],
+      "description": "A relaxing ride through {city}. Turn the sound on!"
+    },
+    "mission_finish": {
+      "titles": [
+        "Mission complete in {city}! #Shorts",
+        "We made it! {game} #Shorts",
+        "Mission done: {game} in {city} #Shorts"
+      ],
+      "description": "Mission complete in {city}! Join the next live and type commands in chat."
+    }
+  },
+  "long_description": "{game} in {city} - best parts of our live: the mission, today's trending talk, a funny break and the finish!\n\nChapters:\n{chapters}\n\nLike, comment, share and subscribe to RideWorld Live!\n#RideWorldLive #Gaming #3DGame"
+}

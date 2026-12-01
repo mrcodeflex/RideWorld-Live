@@ -1,0 +1,80 @@
+{
+  "name": "Dubai",
+  "time": "day",
+  "bikeKey": "ninja",
+  "bikeName": "Kawasaki Ninja",
+  "bikeMax": 160,
+  "theme": "Desert Rush",
+  "music": "Arabic Trap",
+  "ground": "sand",
+  "bldX": 18,
+  "bldW": [
+    0.2,
+    0.3,
+    0.5
+  ],
+  "bldDensity": 0.8,
+  "trees": [
+    "palm"
+  ],
+  "extras": [
+    "dunes",
+    "cactus"
+  ],
+  "sunDir": [
+    0.5,
+    0.6,
+    -0.4
+  ],
+  "pal": {
+    "day": {
+      "sunCol": "#ffd27a",
+      "sun": 1.1,
+      "mid": "#9cc7f0",
+      "bot": "#ffe9b8",
+      "fog": "#ecd9aa"
+    }
+  },
+  "signs": {
+    "texts": [
+      "DUBAI MALL",
+      "BURJ",
+      "GOLD SOUK",
+      "DESERT"
+    ],
+    "colors": [
+      "#ffd24a",
+      "#ff9a3a"
+    ],
+    "n": 8
+  },
+  "helmet": "#c9b27c",
+  "jacket": "#6a5a3a",
+  "jacketDark": "#463b26",
+  "crashChance": 0.025,
+  "missions": [
+    {
+      "n": "Desert rush",
+      "l": "Mission: moru obhijan! Bali r dune er moddhe diye full speed e jete hobe!"
+    },
+    {
+      "n": "Gold delivery",
+      "l": "Mission: Gold Souk e ekta special package pouchate hobe!"
+    },
+    {
+      "n": "Skyscraper ride",
+      "l": "Mission: boro boro building er moddhe diye ekta fast ride!"
+    }
+  ],
+  "talk": [
+    "Guys, Dubai r desert ta dekhen, shona rong er bali!",
+    "Ekhane Ninja bike er speed ta ekdom alada moja!",
+    "Comment e janan, apni ki kokhono Dubai gesen?"
+  ],
+  "clues": [
+    "Bali r dune er upor dekhen.",
+    "Khejur gach er niche lukano ase.",
+    "Ekhon shesh clue, treasure kache!"
+  ],
+  "treasure": "Wow! Box er bhetore Dubai r shona r gohona! Ami ekdom rich!"
+}

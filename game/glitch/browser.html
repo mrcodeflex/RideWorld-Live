@@ -1,0 +1,60 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>browser</title>
+<style>
+*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;background:#202124;font-family:Arial,sans-serif;color:#e8eaed}
+.tabs{height:40px;background:#35363a;display:flex;align-items:flex-end;padding:0 12px;gap:4px}
+.tab{background:#202124;padding:9px 18px;border-radius:10px 10px 0 0;font-size:14px;min-width:180px}
+.bar{height:46px;background:#202124;display:flex;align-items:center;padding:0 14px;gap:10px;border-bottom:1px solid #3c4043}
+.url{flex:1;background:#303134;border-radius:20px;padding:9px 16px;font-size:14px;color:#bdc1c6}
+.page{height:634px;background:#fff;color:#202124;padding:40px 60px;overflow:hidden}
+h1{margin:0 0 18px;font-size:44px;letter-spacing:1px}
+.box{border:1px solid #dfe1e5;border-radius:26px;padding:13px 22px;font-size:20px;width:640px;box-shadow:0 1px 6px rgba(32,33,36,.2)}
+.res{margin:22px 0;max-width:760px}.res a{color:#1a0dab;font-size:20px}.res p{margin:4px 0;color:#4d5156;font-size:15px}
+.caret{display:inline-block;width:2px;height:20px;background:#202124;vertical-align:middle;animation:b .8s infinite}@keyframes b{50%{opacity:0}}
+.sub{display:inline-block;background:#e62117;color:#fff;padding:12px 28px;border-radius:24px;font-weight:bold;font-size:20px;animation:p 1.2s infinite}@keyframes p{50%{transform:scale(1.08)}}
+.row{display:flex;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid #eee;font-size:22px}.n{font-weight:bold;color:#e62117;width:40px}.c{font-size:14px;background:#f1f1f1;border-radius:12px;padding:3px 10px;color:#555}
+.dark{background:#0f0f0f;color:#fff}.dark .row{border-color:#272727}
+</style></head><body>
+<div class="tabs"><div class="tab" id="tab">New tab</div></div>
+<div class="bar"><span>&#9664; &#9654;</span><div class="url" id="url"></div></div>
+<div class="page" id="pg"></div>
+<script>
+const Q=new URLSearchParams(location.search), page=Q.get('page')||'search', city=Q.get('city')||'the city';
+const FACTS={Sylhet:['Sylhet - famous for tea gardens and green hills','Ratargul swamp forest, Jaflong and Lalakhal are top spots'],Dhaka:['Dhaka - capital city of Bangladesh, very busy streets','Delivery riders and rickshaws everywhere'],Dubai:['Dubai - desert city with tall skyscrapers','Palm trees, golden sun and sand dunes'],Tokyo:['Tokyo - neon lights and night streets','Ramen shops, arcades and synthwave vibes'],Paris:['Paris - city of the Eiffel Tower','Cafes, scooters and sunset on the river'],'New York':['New York - tall buildings, yellow taxis','Street lights, hip-hop and never-sleeping streets']};
+const pg=document.getElementById('pg'),url=document.getElementById('url'),tab=document.getElementById('tab');
+function type(el,txt,done){let i=0;const t=setInterval(()=>{el.textContent=txt.slice(0,++i);if(i>=txt.length){clearInterval(t);done&&done();}},90);}
+if(page==='search'){
+  tab.textContent='Search'; url.textContent='search.local';
+  pg.innerHTML='<h1>Search</h1><div class="box"><span id="q"></span><span class="caret"></span></div><div id="r"></div>';
+  type(document.getElementById('q'),'best places in '+city,()=>{const f=FACTS[city]||['Nice city to explore','Lots of streets and views'];
+    setTimeout(()=>{
+      const results=document.getElementById('r');
+      for(const item of f){
+        const card=document.createElement('div'); card.className='res';
+        const heading=document.createElement('a'); heading.textContent=item;
+        const detail=document.createElement('p'); detail.textContent='RideWorld Live - exploring '+city+' in 3D';
+        card.append(heading,detail); results.appendChild(card);
+      }
+    },800);});
+}else if(page==='channel'){
+  tab.textContent='RideWorld Live'; url.textContent='youtube.com/@RideWorldLive';
+  const rawSubs=Q.get('subs'), parsedSubs=rawSubs===null?NaN:Number(rawSubs);
+  const subs=Number.isSafeInteger(parsedSubs)&&parsedSubs>=0?parsedSubs:null;
+  pg.innerHTML='<h1>RideWorld Live</h1><p style="font-size:22px">Live gaming every 2 days &bull; New Shorts daily</p><div id="subscriber-count"></div><div class="sub">SUBSCRIBE</div><p style="font-size:20px;margin-top:30px">Bike Ride &bull; City Runner &bull; Car Taxi &bull; Cricket &bull; Treasure Hunt</p>';
+  if(subs!==null){const count=document.createElement('p');count.style.fontSize='28px';const strong=document.createElement('b');strong.textContent=subs.toLocaleString();count.append(strong,document.createTextNode(' subscribers'));document.getElementById('subscriber-count').appendChild(count);}
+}else{
+  tab.textContent='Trending'; url.textContent='trending'; pg.className='page dark';
+  fetch('/trending.json').then(r=>{if(!r.ok) throw new Error('trending unavailable');return r.json();}).catch(()=>null).then(d=>{
+    const t=(d&&Array.isArray(d.topics))?d.topics:[];
+    pg.innerHTML='<h1>Trending now</h1>';
+    if(!t.length){const empty=document.createElement('p');empty.style.fontSize='22px';empty.textContent='Nothing loaded right now.';pg.appendChild(empty);return;}
+    for(const [i,item] of t.slice(0,5).entries()){
+      const row=document.createElement('div');row.className='row';
+      const number=document.createElement('span');number.className='n';number.textContent=String(i+1);
+      const title=document.createElement('span');title.textContent=String(item.title||'');
+      const category=document.createElement('span');category.className='c';category.textContent=String(item.category||'');
+      row.append(number,title,category);pg.appendChild(row);
+    }
+  });
+}
+</script></body></html>

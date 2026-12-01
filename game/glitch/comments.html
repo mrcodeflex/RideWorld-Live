@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>comments</title>
+<style>
+*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;font-family:Arial,sans-serif}
+.yt{background:#0f0f0f;color:#fff}.tg{background:#17212b;color:#fff}
+.head{height:64px;display:flex;align-items:center;padding:0 30px;font-size:24px;font-weight:bold}.yt .head{background:#212121}.tg .head{background:#242f3d}
+.list{padding:24px 60px;display:flex;flex-direction:column;gap:16px}
+.m{display:flex;gap:14px;align-items:flex-start;animation:in .5s}@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.av{width:44px;height:44px;border-radius:50%;background:#e62117;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:20px;flex:none}
+.tg .av{background:#2b7fff}.u{font-weight:bold;font-size:17px;opacity:.85}.t{font-size:22px;margin-top:3px}
+.tg .b{background:#2b5278;padding:10px 16px;border-radius:14px 14px 14px 4px;max-width:760px}
+.empty{padding:60px;font-size:26px;opacity:.8}
+</style></head><body>
+<div id="root" class="yt"><div class="head" id="h">Live chat</div><div class="list" id="l"></div></div>
+<script>
+const mode=new URLSearchParams(location.search).get('mode')||'youtube';
+document.getElementById('root').className=mode==='telegram'?'tg':'yt';
+document.getElementById('h').textContent=mode==='telegram'?'Viewer messages':'Comments';
+function draw(a){
+  const l=document.getElementById('l');
+  l.replaceChildren();
+  if(!a.length){
+    const empty=document.createElement('div');empty.className='empty';
+    empty.textContent='No messages yet. Type in the live chat and I will read it!';
+    l.appendChild(empty);return;
+  }
+  for(const c of a.slice(-5)){
+    const row=document.createElement('div');row.className='m';
+    const avatar=document.createElement('div');avatar.className='av';
+    avatar.textContent=String(c.user||'?').slice(0,1).toUpperCase();
+    const bubble=document.createElement('div');if(mode==='telegram')bubble.className='b';
+    const user=document.createElement('div');user.className='u';user.textContent=String(c.user||'viewer');
+    const message=document.createElement('div');message.className='t';message.textContent=String(c.text||'');
+    bubble.append(user,message);row.append(avatar,bubble);l.appendChild(row);
+  }
+}
+function load(){fetch('/chat').then(r=>r.json()).then(draw).catch(()=>draw([]));}
+load();setInterval(load,4000);
+</script></body></html>

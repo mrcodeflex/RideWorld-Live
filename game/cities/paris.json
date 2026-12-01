@@ -1,0 +1,77 @@
+{
+  "name": "Paris",
+  "time": "sunset",
+  "bikeKey": "vespa",
+  "bikeName": "Vespa Scooter",
+  "bikeMax": 70,
+  "theme": "Tourist Story",
+  "music": "Chill French Lo-fi",
+  "ground": "grass",
+  "bldX": 14,
+  "bldW": [
+    0.4,
+    0.6,
+    0
+  ],
+  "bldDensity": 1,
+  "trees": [
+    "normal",
+    "bush"
+  ],
+  "extras": [
+    "eiffel"
+  ],
+  "sunDir": [
+    0.8,
+    0.25,
+    -0.4
+  ],
+  "pal": {
+    "sunset": {
+      "sunCol": "#ff9a5a",
+      "sun": 0.9
+    }
+  },
+  "signs": {
+    "texts": [
+      "PARIS",
+      "CAFE",
+      "BOULANGERIE",
+      "LOUVRE"
+    ],
+    "colors": [
+      "#ffd0a0",
+      "#ff8aa0"
+    ],
+    "n": 6
+  },
+  "helmet": "#f2f2f2",
+  "jacket": "#5a6a8a",
+  "jacketDark": "#3a4660",
+  "crashChance": 0.025,
+  "missions": [
+    {
+      "n": "Eiffel sunset tour",
+      "l": "Mission: Eiffel Tower er sunset ta tourist ke dekhate hobe!"
+    },
+    {
+      "n": "Fresh croissant",
+      "l": "Mission: garam croissant ekta cafe e pouchate hobe!"
+    },
+    {
+      "n": "Evening ride",
+      "l": "Mission: Vespa niye shondhya r Paris ghurte hobe!"
+    }
+  ],
+  "talk": [
+    "Guys, Paris r sunset ta dekhen, ekdom ekta painting!",
+    "Ekhane Vespa chalano moja, gari dhire dhire cholche.",
+    "Comment e janan, apni ki Eiffel Tower dekhte chaan?"
+  ],
+  "clues": [
+    "Cafe r pashe lukano ase.",
+    "Phul er bagan e dekhen.",
+    "Ekhon shesh clue, treasure kache!"
+  ],
+  "treasure": "Wow! Box er bhetore Paris r shundor ekta shona r ghori! Moja!"
+}

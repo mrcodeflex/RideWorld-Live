@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>map</title>
+<style>*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;background:#e8e4d8;font-family:Arial,sans-serif}
+#c{position:absolute;inset:0}.card{position:absolute;left:30px;top:30px;background:#fff;border-radius:14px;padding:18px 26px;box-shadow:0 2px 12px #0005;font-size:22px}
+.card b{display:block;font-size:30px;margin-bottom:4px}</style></head><body>
+<canvas id="c" width="1280" height="720"></canvas>
+<div class="card"><b id="name">Route</b><span>Mission route</span></div>
+<script>
+const city=new URLSearchParams(location.search).get('city')||'City';document.getElementById('name').textContent=city+' route';
+const c=document.getElementById('c'),g=c.getContext('2d');let s=7;const r=()=>{s=(s*16807)%2147483647;return (s-1)/2147483646;};
+// background: blocks, roads, park, river
+g.fillStyle='#e8e4d8';g.fillRect(0,0,1280,720);
+for(let i=0;i<70;i++){g.fillStyle=r()<.2?'#cfe3c0':'#f4f1e8';g.fillRect(r()*1200,r()*660,60+r()*90,40+r()*70);}
+g.fillStyle='#a9d3f0';g.beginPath();g.moveTo(0,520);g.bezierCurveTo(300,420,700,640,1280,480);g.lineTo(1280,560);g.bezierCurveTo(700,700,300,500,0,600);g.fill();
+g.strokeStyle='#fff';g.lineWidth=14;for(let x=100;x<1280;x+=180){g.beginPath();g.moveTo(x,0);g.lineTo(x+(r()*40-20),720);g.stroke();}
+for(let y=90;y<720;y+=150){g.beginPath();g.moveTo(0,y);g.lineTo(1280,y+(r()*30-15));g.stroke();}
+const pts=[[160,610],[280,420],[640,400],[760,250],[1100,200]];
+const bg=g.getImageData(0,0,1280,720);let t=0;
+function seg(){return pts.slice(1).map((p,i)=>Math.hypot(p[0]-pts[i][0],p[1]-pts[i][1]));}
+const L=seg(),tot=L.reduce((a,b)=>a+b,0);
+function pos(d){let i=0;while(i<L.length-1&&d>L[i]){d-=L[i];i++;}const k=Math.min(1,d/L[i]);return [pts[i][0]+(pts[i+1][0]-pts[i][0])*k,pts[i][1]+(pts[i+1][1]-pts[i][1])*k];}
+function frame(){
+  g.putImageData(bg,0,0);g.strokeStyle='#1a73e8';g.lineWidth=9;g.lineJoin='round';g.beginPath();pts.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.stroke();
+  g.fillStyle='#34a853';g.beginPath();g.arc(pts[0][0],pts[0][1],14,0,7);g.fill();g.fillStyle='#ea4335';g.beginPath();g.arc(pts[4][0],pts[4][1],16,0,7);g.fill();
+  const p=pos((t%1)*tot);g.fillStyle='#fff';g.beginPath();g.arc(p[0],p[1],16,0,7);g.fill();g.fillStyle='#1a73e8';g.beginPath();g.arc(p[0],p[1],10,0,7);g.fill();
+  t+=.0035;requestAnimationFrame(frame);}
+frame();
+</script></body></html>

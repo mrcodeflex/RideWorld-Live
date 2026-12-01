@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>desktop</title>
+<style>*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;font-family:Arial,sans-serif;background:linear-gradient(135deg,#1b2a4a,#4a2a6a 60%,#c0405a);color:#fff}
+.ic{position:absolute;width:96px;text-align:center;font-size:15px}.ic i{display:block;width:64px;height:64px;margin:0 auto 6px;border-radius:14px;background:#ffffff33;border:2px solid #ffffff66}
+.task{position:absolute;left:0;right:0;bottom:0;height:52px;background:#000a;display:flex;gap:10px;align-items:center;padding:0 16px}.task span{background:#ffffff22;border-radius:8px;padding:8px 16px;font-size:15px}
+.win{position:absolute;left:300px;top:90px;width:680px;height:420px;background:#f3f3f3;color:#222;border-radius:12px;box-shadow:0 10px 40px #0008;display:none;overflow:hidden}
+.win h2{margin:0;padding:14px 20px;background:#ddd;font-size:18px}.win div.r{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;font-size:22px;border-bottom:1px solid #ddd}
+.tg{width:70px;height:34px;border-radius:17px;background:#bbb;position:relative;transition:.4s}.tg:after{content:"";position:absolute;top:4px;left:4px;width:26px;height:26px;border-radius:50%;background:#fff;transition:.4s}.tg.on{background:#2b7fff}.tg.on:after{left:40px}
+#cur{position:absolute;width:0;height:0;border-left:14px solid #fff;border-top:6px solid transparent;border-bottom:18px solid transparent;transform:rotate(-20deg);filter:drop-shadow(0 2px 2px #000);transition:left 1.4s ease,top 1.4s ease;z-index:9}
+</style></head><body>
+<div class="ic" style="left:40px;top:40px"><i></i>Browser</div><div class="ic" style="left:40px;top:150px"><i></i>Studio</div><div class="ic" style="left:40px;top:260px"><i></i>Chat</div><div class="ic" style="left:40px;top:370px"><i></i>Settings</div>
+<div class="win" id="w"><h2 id="wt">RideWorld Studio</h2><div id="wb"></div></div>
+<div class="task"><span>RideWorld Live</span><span>Studio</span></div><div id="cur" style="left:600px;top:300px"></div>
+<script>
+const app=new URLSearchParams(location.search).get('app'),cur=document.getElementById('cur'),w=document.getElementById('w');
+const move=(x,y)=>{cur.style.left=x+'px';cur.style.top=y+'px';};
+const tgl=(id)=>document.getElementById(id).classList.toggle('on');
+if(app==='settings'){
+  document.getElementById('wt').textContent='Game Settings';
+  document.getElementById('wb').innerHTML='<div class="r">Music mood<div class="tg" id="a"></div></div><div class="r">Camera shake<div class="tg on" id="b"></div></div><div class="r">Headlight<div class="tg on" id="c"></div></div><div class="r">Shadows<div class="tg on" id="d"></div></div>';
+  move(70,400);setTimeout(()=>{w.style.display='block';move(900,190);},1500);setTimeout(()=>tgl('a'),3200);setTimeout(()=>move(900,270),4200);setTimeout(()=>tgl('b'),5400);setTimeout(()=>move(900,350),6600);setTimeout(()=>tgl('b'),7800);
+}else{
+  document.getElementById('wb').innerHTML='<div class="r">Scene<b>3D city</b></div><div class="r">Mode<b>Live</b></div><div class="r">Chat commands<b>On</b></div>';
+  const path=[[110,90],[110,200],[110,310],[500,300],[700,140],[400,500],[800,420]];let i=0;
+  move(...path[0]);setInterval(()=>{i=(i+1)%path.length;move(...path[i]);if(i===2)w.style.display='block';if(i===5)w.style.display='none';},2000);
+}
+</script></body></html>

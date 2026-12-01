@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RideWorld Live</title>
+<meta name="viewport" content="width=1280">
+<link rel="stylesheet" href="style.css">
+<style>body.nohud #scoreboard,body.nohud #minimap{display:none!important}</style>
+</head>
+<body>
+<!-- 5 games in 1 file: bike, runner, taxi, cricket, treasure. Open with ?game=bike&city=dubai&minutes=10 for a quick preview (run live/server.py first). -->
+<div id="stage">
+  <canvas id="view" width="1280" height="720"></canvas>
+
+  <div class="hud" id="hud-tl"><div id="badge">B</div><div><div id="cityName"></div><div id="gameName"></div></div></div>
+  <div class="hud" id="hud-tr"><div><span id="speedVal">0</span><span id="speedUnit">km/h</span></div><div id="score"></div><div id="stats"></div></div>
+  <div class="hud" id="hud-bl"><div id="mlabel"></div><div id="mbar"><div id="mfill"></div></div><div id="mtime"></div></div>
+  <div class="hud" id="hint"></div>
+
+  <div id="subtitle"></div>
+  <div id="toast"></div>
+  <div id="scoreboard"></div>
+  <canvas id="minimap" width="150" height="150"></canvas>
+
+  <div id="glitch-layer"></div>
+  <div id="phone-notif"></div>
+  <div id="reconnect"><i></i>Reconnecting...</div>
+
+  <div id="intro"><div class="logo"><span>RW</span><img src="logo.png" alt="" style="position:absolute;width:220px;height:220px;border-radius:50%" onload="this.previousSibling.style.display='none'" onerror="this.style.display='none'"></div><h1>RIDEWORLD LIVE</h1></div>
+  <!-- Outro: NO time, NO city, NO date. Only SUBSCRIBE + Next Live Coming Soon -->
+  <div id="outro"><h1>SUBSCRIBE</h1><div class="btn">&#9654; RIDEWORLD LIVE</div><p>NEXT LIVE COMING SOON</p></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="textures.js"></script>
+<script src="engine.js"></script>
+<script src="physics.js"></script>
+<script src="avatar.js"></script>
+<script src="voice.js"></script>
+<script src="games/bike.js"></script>
+<script src="games/runner.js"></script>
+<script src="games/taxi.js"></script>
+<script src="games/cricket.js"></script>
+<script src="games/treasure.js"></script>
+<script src="glitch/glitch.js"></script>
+<script>
+/* ================= DIRECTOR =================
+   Runs the whole show on a clock that comes from the server (RW.plan.startEpoch), so a Chrome restart just continues. */
+(async function () {
+  const RW = window.RW, Q = new URLSearchParams(location.search);
+  const getJ = (u) => fetch(u).then((r) => { if (!r.ok) throw 0; return r.json(); });
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  let errs = 0;
+  window.onerror = (m) => { console.error(m); if (errs++ < 5) RW.event('js_error', { msg: String(m).slice(0, 160) }); };
+
+  const cfg = await getJ('config.json').catch(() => ({}));
+  let plan = await getJ('/run.json').catch(() => null);
+  if (!plan) {                                        // preview mode (no server)
+    const m = +(Q.get('minutes') || 10), g = Q.get('game') || 'bike', all = ['bike', 'runner', 'taxi', 'cricket', 'treasure'];
+    plan = { game: g, city: Q.get('city') || 'dubai', minutes: m, startEpoch: Date.now(), glitchTimes: [m * 20], trendTimes: [m * 30], topics: [],
+      mini: { game: all.filter((x) => x !== g)[0], start: m * 60 * .35, end: m * 60 * .65 } };
+  }
+  RW.plan = plan; RW.cfg = cfg;
+  const city = await getJ('cities/' + plan.city + '.json'); city.key = plan.city;
+  RW.initEngine(cfg, city);
+  RW.avatar = RW.makeAvatar(RW.avatarLook(city)); RW.scene.add(RW.avatar.root);
+  RW.hud.set('cityName', city.name.toUpperCase());
+
+  let cur = null, phase = 'intro', busy = false, miniState = 0;
+  const fired = new Set(), total = plan.minutes * 60;
+
+  function startGame(name) {
+    if (cur && cur.stop) cur.stop();
+    cur = RW.games[name]; if (!cur.inited) { cur.init(); cur.inited = true; }
+    RW.world.setMode(cur.mode); RW.hud.set('gameName', cur.title); RW.hud.set('badge', cur.badge);
+    RW.hud.html('hint', '<span>TYPE IN CHAT: <b>' + cur.hint + '</b></span>');
+    cur.start(); RW.event('game', { name });
+  }
+
+  // ---------- trending talk (safe topics only, Bangla + English mix) ----------
+  async function trendTalk(i) {
+    busy = true;
+    let topics = plan.topics || [];
+    if (topics.length) topics = plan.trendTimes.length === 1 ? topics.slice(0, 3) : [topics[i % topics.length], topics[(i + 1) % topics.length]].filter((v, k, a) => a.indexOf(v) === k);
+    else topics = [{ title: 'city talk', lines: city.talk || ['Ajke amra ' + city.name + ' e ghurchi. Darun lagche!'] }];
+    RW.event('trending', { topic: topics.map((t) => t.title).join(' | ') });
+    for (const t of topics) {
+      if (phase !== 'play') break;
+      for (const line of t.lines) { await RW.voice.say(line); await sleep(RW.rand(4500, 8000)); if (phase !== 'play') break; }
+    }
+    busy = false;
+  }
+  async function interrupt(fn) { busy = true; try { await fn(); } catch (e) { console.error(e); } busy = false; }
+
+  async function switchMini(on) {
+    busy = true;
+    await RW.voice.say(on ? 'Ekta mini game khelbo guys! Dekhi ki hoy!' : 'Abar main game e fire jai!', { prio: true });
+    startGame(on ? plan.mini.game : plan.game); miniState = on ? 1 : 2; busy = false;
+  }
+
+  // ---------- intro / outro ----------
+  async function intro() {
+    const el = RW.$('intro'); el.style.display = 'flex'; el.style.opacity = 1; el.style.transition = 'opacity 1.5s';
+    RW.audio.init(); if (cfg.intro_music !== 'off') RW.music.start(city.key);
+    RW.voice.say(plan.introLine || ('Assalamualaikum guys! Welcome to RideWorld Live! Ajke amra ' + city.name + ' e! Let\'s Go!'), { prio: true });
+    await sleep(8000); el.style.opacity = 0; RW.avatar.wave(4); await sleep(1500); el.style.display = 'none';
+    await sleep(Math.max(0, 15000 - 9500));
+    phase = 'play';
+  }
+  async function outro() {
+    phase = 'outro'; busy = true; if (cur) cur.ending = true; RW.music.slow(.8); RW.voice.clear();
+    await sleep(2500); document.body.classList.add('nohud'); RW.$('outro').style.display = 'flex';
+    RW.avatar.wave(8); RW.event('outro');
+    await RW.voice.say(cfg.outro_line || 'Abar dekha hobe.. next video te, keep in touch with subscribe! Ar ha, like, comment, share korte bhulben na! Allah Hafez, dekha hobe next live e!', { prio: true });
+    while (RW.elapsed() < total) await sleep(500);
+    phase = 'done'; RW.event('end');
+  }
+
+  // ---------- timeline ----------
+  function director(el) {
+    if (phase !== 'play') return;
+    if (el >= total - 20) { outro(); return; }
+    if (busy || RW.glitch.busy) return;
+    if (plan.mini) {
+      if (miniState === 0 && el >= plan.mini.start && el < plan.mini.end) { switchMini(true); return; }
+      if (miniState === 1 && el >= plan.mini.end) { switchMini(false); return; }
+    }
+    if (el > total - 110) return;
+    (plan.glitchTimes || []).forEach((t, i) => { if (!busy && el >= t && !fired.has('g' + i)) { fired.add('g' + i); if (cfg.glitch !== 'off' && el < t + 150) interrupt(() => RW.glitch.run()); } });
+    if (busy) return;
+    (plan.trendTimes || []).forEach((t, i) => { if (!busy && el >= t && !fired.has('t' + i)) { fired.add('t' + i); if (cfg.trending !== 'off' && el < t + 150) trendTalk(i); } });
+  }
+
+  // ---------- chat commands (from live/chat.py through the server) ----------
+  setInterval(async () => {
+    if (cfg.chat_commands === 'off' || phase !== 'play' || RW.glitch.busy) return;
+    const list = await getJ('/cmds').catch(() => []);
+    for (const c of list) {
+      if (c.cmd === '!rain') RW.setRain(!RW.rainOn); else if (c.cmd === '!night' && cur !== RW.games.bike) RW.toggleNight(); else if (c.cmd === '!music' && cur !== RW.games.bike) RW.music.next();
+      else if (cur && cur.cmd) cur.cmd(c.cmd, c.user);
+    }
+  }, 1500);
+
+  // ---------- auto quality: if CPU rendering is too slow, step the graphics down ----------
+  let frames = 0, lowFor = 0, qStep = 0;
+  setInterval(() => {
+    const fps = frames / 3; frames = 0; if (cfg.auto_quality === 'off') return;
+    lowFor = fps < 18 ? lowFor + 3 : 0;
+    if (lowFor >= 15 && qStep < 5) {
+      lowFor = 0; qStep++;
+      if (qStep === 1) { RW.renderer.shadowMap.enabled = false; RW.sun.castShadow = false; RW.scene.traverse((o) => { const m = o.material; if (m) (Array.isArray(m) ? m : [m]).forEach((x) => (x.needsUpdate = true)); }); }
+      else if (qStep === 2) { RW.fx.particles = false; RW.rain.visible = false; }
+      else if (qStep === 3) RW.setScale(.75);
+      else if (qStep === 4) { RW.fx.headlight = false; RW.world.setLamps(RW.pal.lamp); }
+      else RW.setScale(.6);
+      RW.event('quality', { step: qStep, fps: Math.round(fps) });
+    }
+  }, 3000);
+
+  // ---------- start ----------
+  const el0 = RW.elapsed(), resume = el0 > 25;
+  RW.audio.init();
+  if (resume) {                                         // Chrome restarted mid-live: continue, skip intro, skip missed breaks
+    (plan.glitchTimes || []).forEach((t, i) => { if (el0 > t) fired.add('g' + i); }); (plan.trendTimes || []).forEach((t, i) => { if (el0 > t) fired.add('t' + i); });
+    const inMini = plan.mini && el0 >= plan.mini.start && el0 < plan.mini.end; miniState = plan.mini && el0 >= plan.mini.end ? 2 : inMini ? 1 : 0;
+    startGame(inMini ? plan.mini.game : plan.game); if (cfg.intro_music !== 'off') RW.music.start(city.key); phase = 'play';
+  } else { intro(); startGame(plan.game); }                // intro line is queued first, mission line after
+
+  let last = performance.now();
+  function frame(now) {
+    requestAnimationFrame(frame);
+    const dt = Math.min(.1, (now - last) / 1000); last = now; frames++;
+    try { RW.voice.tick(); cur.update(dt); RW.avatar.update(dt); RW.updateEnv(dt); RW.render(); director(RW.elapsed()); }
+    catch (e) { console.error(e); if (errs++ < 5) RW.event('js_error', { msg: String(e && e.stack || e).slice(0, 200) }); }
+  }
+  requestAnimationFrame(frame);
+  window.RWdebug = { RW, startGame: (n) => startGame(n), get cur() { return cur; } };
+})();
+</script>
+</body>
+</html>

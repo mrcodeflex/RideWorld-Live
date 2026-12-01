@@ -1,0 +1,77 @@
+{
+  "name": "Dhaka",
+  "time": "day",
+  "bikeKey": "pulsar",
+  "bikeName": "Pulsar 150",
+  "bikeMax": 120,
+  "theme": "Delivery Rush",
+  "music": "Trap + Bengali Rap",
+  "ground": "concrete",
+  "bldX": 14,
+  "bldW": [
+    0.3,
+    0.4,
+    0.3
+  ],
+  "bldDensity": 1,
+  "trees": [
+    "normal",
+    "bush"
+  ],
+  "extras": [],
+  "sunDir": [
+    0.1,
+    1,
+    -0.2
+  ],
+  "pal": {
+    "day": {
+      "sunCol": "#ffffff",
+      "sun": 1.1,
+      "bot": "#f4f8ff"
+    }
+  },
+  "signs": {
+    "texts": [
+      "DHAKA",
+      "BIRIYANI",
+      "MOBILE",
+      "BAKERY",
+      "FAST FOOD"
+    ],
+    "colors": [
+      "#ffd24a",
+      "#4aa3ff"
+    ],
+    "n": 8
+  },
+  "helmet": "#111111",
+  "jacket": "#3a3a40",
+  "jacketDark": "#26262a",
+  "crashChance": 0.025,
+  "missions": [
+    {
+      "n": "Biriyani delivery",
+      "l": "Mission: garam biriyani delivery korte hobe, time kom!"
+    },
+    {
+      "n": "Parcel rush",
+      "l": "Mission: ekta urgent parcel Gulshan e pouchate hobe!"
+    },
+    {
+      "n": "Food rush hour",
+      "l": "Mission: jam er moddhe diye taratari food pouchate hobe!"
+    }
+  ],
+  "talk": [
+    "Guys, Dhaka er traffic ta dekhen, bike chalano ekta challenge!",
+    "Ekhane delivery rider der kothin kaj. Salute tader ke!",
+    "Comment e janan, Dhaka te apnar favourite khabar ki?"
+  ],
+  "clues": [
+    "Boro building er pashe lukano ase.",
+    "Rasta r gach er niche dekhen.",
+    "Ekhon shesh clue, treasure kache!"
+  ],
+  "treasure": "Wow! Box er bhetore Dhaka r shorboche boro biriyani er dekchi! Moja hoye gelo!"
+}

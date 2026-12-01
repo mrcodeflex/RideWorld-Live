@@ -1,0 +1,82 @@
+{
+  "name": "Sylhet",
+  "time": "day",
+  "bikeKey": "hero",
+  "bikeName": "Hero Splendor",
+  "bikeMax": 90,
+  "theme": "Tea Garden - Tourist Story",
+  "music": "Folk + Lo-fi",
+  "ground": "grass",
+  "bldX": 36,
+  "bldW": [
+    0.8,
+    0.2,
+    0
+  ],
+  "bldDensity": 0.35,
+  "trees": [
+    "normal",
+    "pine",
+    "bush"
+  ],
+  "extras": [
+    "tea",
+    "hills"
+  ],
+  "sunDir": [
+    0.7,
+    0.35,
+    -0.4
+  ],
+  "pal": {
+    "day": {
+      "sunCol": "#ffb070",
+      "sun": 1.0,
+      "mid": "#a9c8f0",
+      "bot": "#ffd9a8",
+      "fog": "#ecd8bd",
+      "amb": 0.5
+    }
+  },
+  "signs": {
+    "texts": [
+      "SYLHET TEA",
+      "TEA GARDEN",
+      "WELCOME"
+    ],
+    "colors": [
+      "#7dff7d",
+      "#ffd24a"
+    ],
+    "n": 6
+  },
+  "helmet": "#2e7d32",
+  "jacket": "#2a4a3a",
+  "jacketDark": "#1d352a",
+  "crashChance": 0.025,
+  "missions": [
+    {
+      "n": "Tea garden tour",
+      "l": "Mission: tourist ke Sylhet er tea garden ghurie dekhate hobe!"
+    },
+    {
+      "n": "Deliver fresh tea",
+      "l": "Mission: ekdom fresh cha pata Zindabazar e pouchate hobe!"
+    },
+    {
+      "n": "Hill view ride",
+      "l": "Mission: shobuj pahar er upor diye sundor ekta ride!"
+    }
+  ],
+  "talk": [
+    "Guys, Sylhet er cha bagan ta dekhen, kemon shanto lagche!",
+    "Ekhane shokal er sun ta ekdom golden. Apnara ki kokhono Sylhet e esechen?",
+    "Comment e janan, apnar favourite place ta ki!"
+  ],
+  "clues": [
+    "Cha bagan er majhe lukano ase.",
+    "Pahar er pashe ekta boro gach.",
+    "Ekhon shesh clue, treasure kache!"
+  ],
+  "treasure": "Wow! Box er bhetore Sylhet er shona rong er cha pata! Ami dhoni hoye gelam!"
+}

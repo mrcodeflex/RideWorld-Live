@@ -1,0 +1,73 @@
+{
+  "name": "New York",
+  "time": "night",
+  "bikeKey": "harley",
+  "bikeName": "Harley Davidson",
+  "bikeMax": 130,
+  "theme": "Night City",
+  "music": "Hip-Hop",
+  "ground": "concrete",
+  "bldX": 14,
+  "bldW": [
+    0.1,
+    0.3,
+    0.6
+  ],
+  "bldDensity": 1,
+  "trees": [
+    "normal"
+  ],
+  "extras": [],
+  "sunDir": [
+    0.4,
+    0.7,
+    -0.5
+  ],
+  "pal": {
+    "night": {
+      "fog": "#14182e"
+    }
+  },
+  "signs": {
+    "texts": [
+      "NYC",
+      "TAXI",
+      "PIZZA",
+      "BROADWAY"
+    ],
+    "colors": [
+      "#ffb02e",
+      "#ff3b3b"
+    ],
+    "n": 8
+  },
+  "helmet": "#111111",
+  "jacket": "#3a2a2a",
+  "jacketDark": "#241a1a",
+  "crashChance": 0.025,
+  "missions": [
+    {
+      "n": "Night city run",
+      "l": "Mission: New York r raat er rasta diye Harley chalate hobe!"
+    },
+    {
+      "n": "Pizza delivery",
+      "l": "Mission: garam pizza Times Square e pouchate hobe!"
+    },
+    {
+      "n": "Broadway ride",
+      "l": "Mission: Broadway diye full speed e ekta ride!"
+    }
+  ],
+  "talk": [
+    "Guys, New York r boro boro building ta dekhen, ekdom sky chuye!",
+    "Ekhane Harley r awaj ta ekdom gambhir. Hip-hop beat o dhoronshoi!",
+    "Comment e janan, apnar favourite city ta ki?"
+  ],
+  "clues": [
+    "Boro building r pashe dekhen.",
+    "Taxi stand er kache lukano ase.",
+    "Ekhon shesh clue, treasure kache!"
+  ],
+  "treasure": "Wow! Box er bhetore New York r shona r pizza! Moja hoye gelo!"
+}

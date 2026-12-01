@@ -1,0 +1,82 @@
+{
+  "name": "Tokyo",
+  "time": "night",
+  "bikeKey": "r15",
+  "bikeName": "Yamaha R15",
+  "bikeMax": 140,
+  "theme": "Night Neon",
+  "music": "Synthwave",
+  "ground": "concrete",
+  "bldX": 14,
+  "bldW": [
+    0.15,
+    0.35,
+    0.5
+  ],
+  "bldDensity": 1,
+  "trees": [
+    "normal"
+  ],
+  "leaf": [
+    "#ff9ec8",
+    "#ffb3d6",
+    "#f58bb8"
+  ],
+  "extras": [],
+  "sunDir": [
+    0.4,
+    0.7,
+    -0.5
+  ],
+  "pal": {
+    "night": {
+      "top": "#2a1450",
+      "mid": "#4a1f7a",
+      "bot": "#a03a9a",
+      "fog": "#2a1442"
+    }
+  },
+  "signs": {
+    "texts": [
+      "TOKYO",
+      "RAMEN",
+      "NEON",
+      "SHIBUYA",
+      "ARCADE"
+    ],
+    "colors": [
+      "#ff4fd8",
+      "#39d0ff"
+    ],
+    "n": 16
+  },
+  "helmet": "#ff4fd8",
+  "jacket": "#2a2a4a",
+  "jacketDark": "#18183a",
+  "crashChance": 0.025,
+  "missions": [
+    {
+      "n": "Neon night ride",
+      "l": "Mission: Tokyo r neon rasta diye night ride korte hobe!"
+    },
+    {
+      "n": "Ramen delivery",
+      "l": "Mission: garam ramen ekta shop e pouchate hobe!"
+    },
+    {
+      "n": "Shibuya run",
+      "l": "Mission: Shibuya crossing porjonto speed e jete hobe!"
+    }
+  ],
+  "talk": [
+    "Guys, Tokyo r neon light ta dekhen, ekdom movie r moto!",
+    "Ekhane raat e shob chokchok kore. Synthwave music ta perfect!",
+    "Comment e janan, apnar favourite anime ta ki?"
+  ],
+  "clues": [
+    "Gulabi gach er niche dekhen.",
+    "Neon alo r pashe lukano ase.",
+    "Ekhon shesh clue, treasure kache!"
+  ],
+  "treasure": "Wow! Box er bhetore Tokyo r neon shona! Ekdom jhokjhoke!"
+}
