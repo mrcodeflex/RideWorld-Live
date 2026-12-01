@@ -1,0 +1,34 @@
+# ===== VIDEOS - NEVER push to repo (500 MB storage limit) =====
+# Video file kokhono repo te push kora jabe na
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.flv
+live-video.mp4
+output/
+temp/
+tmp/
+
+# ===== Audio generated at runtime (keep only small placeholders) =====
+*.wav
+!assets/sounds/*.wav
+
+# ===== Secrets - NEVER commit =====
+# Secret gula GitHub Secrets e rakho, file e na
+.env
+*.pem
+client_secret*.json
+token.json
+cookies.txt
+
+# ===== Python / Node junk =====
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
