@@ -1,0 +1,59 @@
+name: Trending
+
+# 18:00 Dhaka (12:00 UTC): fetch safe trending topics (YouTube Trending, Google Trends, Google News) and write game/trending.json
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rideworld-trending
+  cancel-in-progress: false
+
+jobs:
+  trending:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: pip install --quiet requests
+      - name: Fetch + write the Bangla/English script
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python3 trending/fetch.py || echo "fetch failed - backup (city talk) will be used"
+          python3 trending/script.py
+      - name: Save game/trending.json (small JSON)
+        run: |
+          git config user.name "rideworld-bot"
+          git config user.email "rideworld-bot@users.noreply.github.com"
+          git add game/trending.json
+          if ! git diff --cached --quiet; then
+            git commit -m "trending"
+            for i in 1 2 3; do
+              if git pull --rebase -q && git push -q; then
+                echo "State pushed successfully."
+                exit 0
+              fi
+              git rebase --abort >/dev/null 2>&1 || true
+              echo "State push attempt $i failed." >&2
+              sleep $((i * 5))
+            done
+            echo "ERROR: unable to push state after 3 attempts." >&2
+            exit 1
+          fi
+      - name: Telegram on failure
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 tools/notify.py "TRENDING job failed - the live will talk about the city instead."
+      - name: Cleanup
+        if: always()
+        run: rm -rf /tmp/*.mp4 /tmp/*.mkv output/ temp/ live-video.mp4 && df -h

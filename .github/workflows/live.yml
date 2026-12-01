@@ -1,0 +1,105 @@
+name: Live
+
+# Wakes up at 6 hours of the day (UTC). A cheap "gate" job asks live/scheduler.py: is it time for a live?
+# Rule: one live every 2 days, start slot cycles through 6 times + random 0-30 min shift.
+# Phone: Actions tab -> Live -> Run workflow -> tick "force" to go live right now. Tick "dry" to test without YouTube.
+on:
+  schedule:
+    - cron: '0 2,6,10,14,18,22 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Go live now (ignore the 2-day rule)'
+        type: boolean
+        default: false
+      dry:
+        description: 'Test only: no YouTube, short dry run + screenshot to Telegram'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write            # to save small state JSON (state/*.json, game/config.json) - never videos
+
+concurrency:
+  group: rideworld-live
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.d.outputs.go }}
+      shift: ${{ steps.d.outputs.shift }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: d
+        env:
+          FORCE: ${{ inputs.force && 'true' || 'false' }}
+        run: python3 live/scheduler.py
+
+  live:
+    needs: gate
+    if: needs.gate.outputs.go == 'true' || inputs.dry
+    runs-on: ubuntu-latest
+    timeout-minutes: 230
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Random 0-30 min shift (so the start time is never exactly the same)
+        if: ${{ !inputs.dry && !inputs.force }}
+        run: sleep ${{ needs.gate.outputs.shift }}
+
+      - name: Install tools (virtual screen, virtual sound card, ffmpeg)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb pulseaudio pulseaudio-utils ffmpeg fonts-dejavu-core
+          pip install --quiet requests
+          google-chrome --version || chromium --version || true
+
+      - name: Install Piper TTS voice (free)
+        run: bash live/install_piper.sh
+
+      - name: Run the live
+        env:
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 live/run_live.py ${{ inputs.dry && '--dry --minutes 3' || '' }}
+
+      - name: Save small state files (JSON only)
+        if: ${{ always() && !inputs.dry }}
+        run: |
+          git config user.name "rideworld-bot"
+          git config user.email "rideworld-bot@users.noreply.github.com"
+          git add state game/config.json
+          if ! git diff --cached --quiet; then
+            git commit -m "live state"
+            for i in 1 2 3; do
+              if git pull --rebase -q && git push -q; then
+                echo "State pushed successfully."
+                exit 0
+              fi
+              git rebase --abort >/dev/null 2>&1 || true
+              echo "State push attempt $i failed." >&2
+              sleep $((i * 5))
+            done
+            echo "ERROR: unable to push state after 3 attempts." >&2
+            exit 1
+          fi
+
+      - name: Tell me on Telegram if it failed
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 tools/notify.py "LIVE FAILED - open GitHub > Actions > Live to see why: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      - name: Cleanup (nothing big is kept)
+        if: always()
+        run: |
+          rm -rf /tmp/*.mp4 /tmp/*.mkv output/ temp/ live-video.mp4 && df -h
