@@ -1,1 +1,1015 @@
-{}
+{
+ "date": "2026-12-03T00:28:11.371014Z",
+ "video_id": null,
+ "game": "treasure",
+ "city": "paris",
+ "minutes": 90,
+ "video_offset": 6.0,
+ "restarts": 0,
+ "topics": [
+  "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilp",
+  "Yamal & Olise Laughed Too Early... Haalands Surprise",
+  "Riya Jack ke dhoka dilo | Indian Theft stimulator Auto new update | #viralsherubhai"
+ ],
+ "events": [
+  {
+   "type": "game",
+   "t": 8.045,
+   "name": "treasure"
+  },
+  {
+   "type": "clue",
+   "t": 22.735
+  },
+  {
+   "type": "quality",
+   "t": 22.876,
+   "step": 1,
+   "fps": 14
+  },
+  {
+   "type": "clue",
+   "t": 46.243
+  },
+  {
+   "type": "clue",
+   "t": 71.519
+  },
+  {
+   "type": "mission_finish",
+   "t": 88.238
+  },
+  {
+   "type": "clue",
+   "t": 100.522
+  },
+  {
+   "type": "clue",
+   "t": 119.256
+  },
+  {
+   "type": "clue",
+   "t": 137.296
+  },
+  {
+   "type": "mission_finish",
+   "t": 160.022
+  },
+  {
+   "type": "clue",
+   "t": 179.579
+  },
+  {
+   "type": "clue",
+   "t": 202.128
+  },
+  {
+   "type": "clue",
+   "t": 217.69
+  },
+  {
+   "type": "mission_finish",
+   "t": 250.111
+  },
+  {
+   "type": "clue",
+   "t": 278.8
+  },
+  {
+   "type": "glitch",
+   "t": 283.049,
+   "kind": "map"
+  },
+  {
+   "type": "clue",
+   "t": 305.198
+  },
+  {
+   "type": "clue",
+   "t": 331.46
+  },
+  {
+   "type": "mission_finish",
+   "t": 350.487
+  },
+  {
+   "type": "clue",
+   "t": 382.288
+  },
+  {
+   "type": "clue",
+   "t": 391.454
+  },
+  {
+   "type": "clue",
+   "t": 405.885
+  },
+  {
+   "type": "mission_finish",
+   "t": 431.268
+  },
+  {
+   "type": "clue",
+   "t": 458.69
+  },
+  {
+   "type": "clue",
+   "t": 479.584
+  },
+  {
+   "type": "clue",
+   "t": 493.896
+  },
+  {
+   "type": "mission_finish",
+   "t": 511.867
+  },
+  {
+   "type": "clue",
+   "t": 531.6
+  },
+  {
+   "type": "clue",
+   "t": 541.298
+  },
+  {
+   "type": "clue",
+   "t": 560.467
+  },
+  {
+   "type": "mission_finish",
+   "t": 582.055
+  },
+  {
+   "type": "clue",
+   "t": 605.249
+  },
+  {
+   "type": "clue",
+   "t": 627.194
+  },
+  {
+   "type": "clue",
+   "t": 637.86
+  },
+  {
+   "type": "mission_finish",
+   "t": 663.177
+  },
+  {
+   "type": "clue",
+   "t": 678.117
+  },
+  {
+   "type": "clue",
+   "t": 704.45
+  },
+  {
+   "type": "clue",
+   "t": 720.693
+  },
+  {
+   "type": "mission_finish",
+   "t": 742.441
+  },
+  {
+   "type": "clue",
+   "t": 757.45
+  },
+  {
+   "type": "glitch",
+   "t": 761.017,
+   "kind": "settings"
+  },
+  {
+   "type": "clue",
+   "t": 792.109
+  },
+  {
+   "type": "clue",
+   "t": 821.609
+  },
+  {
+   "type": "mission_finish",
+   "t": 846.407
+  },
+  {
+   "type": "clue",
+   "t": 862.137
+  },
+  {
+   "type": "clue",
+   "t": 877.96
+  },
+  {
+   "type": "clue",
+   "t": 904.054
+  },
+  {
+   "type": "mission_finish",
+   "t": 936.263
+  },
+  {
+   "type": "clue",
+   "t": 960.609
+  },
+  {
+   "type": "clue",
+   "t": 972.49
+  },
+  {
+   "type": "clue",
+   "t": 985.646
+  },
+  {
+   "type": "mission_finish",
+   "t": 1016.189
+  },
+  {
+   "type": "clue",
+   "t": 1051.612
+  },
+  {
+   "type": "clue",
+   "t": 1080.945
+  },
+  {
+   "type": "clue",
+   "t": 1089.861
+  },
+  {
+   "type": "mission_finish",
+   "t": 1109.677
+  },
+  {
+   "type": "clue",
+   "t": 1125.409
+  },
+  {
+   "type": "clue",
+   "t": 1152.426
+  },
+  {
+   "type": "clue",
+   "t": 1174.225
+  },
+  {
+   "type": "mission_finish",
+   "t": 1196.264
+  },
+  {
+   "type": "clue",
+   "t": 1212.85
+  },
+  {
+   "type": "clue",
+   "t": 1234.816
+  },
+  {
+   "type": "clue",
+   "t": 1251.286
+  },
+  {
+   "type": "mission_finish",
+   "t": 1277.188
+  },
+  {
+   "type": "clue",
+   "t": 1293.396
+  },
+  {
+   "type": "clue",
+   "t": 1307.302
+  },
+  {
+   "type": "clue",
+   "t": 1319.812
+  },
+  {
+   "type": "mission_finish",
+   "t": 1342.749
+  },
+  {
+   "type": "clue",
+   "t": 1358.419
+  },
+  {
+   "type": "clue",
+   "t": 1383.846
+  },
+  {
+   "type": "clue",
+   "t": 1398.186
+  },
+  {
+   "type": "mission_finish",
+   "t": 1419.106
+  },
+  {
+   "type": "clue",
+   "t": 1436.97
+  },
+  {
+   "type": "clue",
+   "t": 1454.755
+  },
+  {
+   "type": "clue",
+   "t": 1484.037
+  },
+  {
+   "type": "mission_finish",
+   "t": 1515.345
+  },
+  {
+   "type": "clue",
+   "t": 1548.426
+  },
+  {
+   "type": "clue",
+   "t": 1574.485
+  },
+  {
+   "type": "clue",
+   "t": 1596.425
+  },
+  {
+   "type": "mission_finish",
+   "t": 1614.394
+  },
+  {
+   "type": "clue",
+   "t": 1640.286
+  },
+  {
+   "type": "clue",
+   "t": 1660.723
+  },
+  {
+   "type": "clue",
+   "t": 1683.752
+  },
+  {
+   "type": "mission_finish",
+   "t": 1713.005
+  },
+  {
+   "type": "clue",
+   "t": 1720.63
+  },
+  {
+   "type": "clue",
+   "t": 1739.015
+  },
+  {
+   "type": "clue",
+   "t": 1758.854
+  },
+  {
+   "type": "mission_finish",
+   "t": 1778.478
+  },
+  {
+   "type": "clue",
+   "t": 1798.458
+  },
+  {
+   "type": "glitch",
+   "t": 1817.001,
+   "kind": "map"
+  },
+  {
+   "type": "clue",
+   "t": 1820.165
+  },
+  {
+   "type": "clue",
+   "t": 1837.919
+  },
+  {
+   "type": "mission_finish",
+   "t": 1860.736
+  },
+  {
+   "type": "clue",
+   "t": 1891.101
+  },
+  {
+   "type": "game",
+   "t": 1894.038,
+   "name": "runner"
+  },
+  {
+   "type": "quality",
+   "t": 1909.875,
+   "step": 2,
+   "fps": 12
+  },
+  {
+   "type": "quality",
+   "t": 1925.038,
+   "step": 3,
+   "fps": 12
+  },
+  {
+   "type": "crash",
+   "t": 1944.087
+  },
+  {
+   "type": "crash",
+   "t": 1949.529
+  },
+  {
+   "type": "quality",
+   "t": 1954.875,
+   "step": 4,
+   "fps": 18
+  },
+  {
+   "type": "crash",
+   "t": 1956.242
+  },
+  {
+   "type": "mission_finish",
+   "t": 1974.039
+  },
+  {
+   "type": "mission_finish",
+   "t": 2053.408
+  },
+  {
+   "type": "crash",
+   "t": 2071.369
+  },
+  {
+   "type": "quality",
+   "t": 2078.025,
+   "step": 5,
+   "fps": 18
+  },
+  {
+   "type": "trending",
+   "t": 2082.022,
+   "topic": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilp | Yamal & Olise Laughed Too Early... Haalands Surprise"
+  },
+  {
+   "type": "mission_finish",
+   "t": 2106.388
+  },
+  {
+   "type": "crash",
+   "t": 2132.344
+  },
+  {
+   "type": "mission_finish",
+   "t": 2200.616
+  },
+  {
+   "type": "crash",
+   "t": 2227.082
+  },
+  {
+   "type": "crash",
+   "t": 2250.286
+  },
+  {
+   "type": "mission_finish",
+   "t": 2279.835
+  },
+  {
+   "type": "glitch",
+   "t": 2314.006,
+   "kind": "notify"
+  },
+  {
+   "type": "crash",
+   "t": 2345.635
+  },
+  {
+   "type": "mission_finish",
+   "t": 2355.467
+  },
+  {
+   "type": "crash",
+   "t": 2368.84
+  },
+  {
+   "type": "mission_finish",
+   "t": 2439.772
+  },
+  {
+   "type": "crash",
+   "t": 2450.752
+  },
+  {
+   "type": "crash",
+   "t": 2496.509
+  },
+  {
+   "type": "mission_finish",
+   "t": 2515.172
+  },
+  {
+   "type": "crash",
+   "t": 2545.474
+  },
+  {
+   "type": "glitch",
+   "t": 2585.018,
+   "kind": "map"
+  },
+  {
+   "type": "mission_finish",
+   "t": 2589.925
+  },
+  {
+   "type": "crash",
+   "t": 2594.156
+  },
+  {
+   "type": "crash",
+   "t": 2635.238
+  },
+  {
+   "type": "mission_finish",
+   "t": 2648.513
+  },
+  {
+   "type": "crash",
+   "t": 2715.85
+  },
+  {
+   "type": "mission_finish",
+   "t": 2724.679
+  },
+  {
+   "type": "crash",
+   "t": 2744.664
+  },
+  {
+   "type": "crash",
+   "t": 2769.71
+  },
+  {
+   "type": "mission_finish",
+   "t": 2804.282
+  },
+  {
+   "type": "mission_finish",
+   "t": 2869.538
+  },
+  {
+   "type": "mission_finish",
+   "t": 2928.897
+  },
+  {
+   "type": "crash",
+   "t": 2979.296
+  },
+  {
+   "type": "glitch",
+   "t": 2980.002,
+   "kind": "browser"
+  },
+  {
+   "type": "crash",
+   "t": 2990.306
+  },
+  {
+   "type": "mission_finish",
+   "t": 3017.87
+  },
+  {
+   "type": "crash",
+   "t": 3042.943
+  },
+  {
+   "type": "mission_finish",
+   "t": 3081.968
+  },
+  {
+   "type": "crash",
+   "t": 3101.721
+  },
+  {
+   "type": "mission_finish",
+   "t": 3187.025
+  },
+  {
+   "type": "crash",
+   "t": 3237.06
+  },
+  {
+   "type": "mission_finish",
+   "t": 3260.129
+  },
+  {
+   "type": "mission_finish",
+   "t": 3352.387
+  },
+  {
+   "type": "crash",
+   "t": 3384.219
+  },
+  {
+   "type": "mission_finish",
+   "t": 3407.708
+  },
+  {
+   "type": "crash",
+   "t": 3474.269
+  },
+  {
+   "type": "mission_finish",
+   "t": 3500.688
+  },
+  {
+   "type": "crash",
+   "t": 3503.097
+  },
+  {
+   "type": "crash",
+   "t": 3507.532
+  },
+  {
+   "type": "game",
+   "t": 3512.995,
+   "name": "treasure"
+  },
+  {
+   "type": "clue",
+   "t": 3525.467
+  },
+  {
+   "type": "clue",
+   "t": 3552.372
+  },
+  {
+   "type": "clue",
+   "t": 3564.194
+  },
+  {
+   "type": "mission_finish",
+   "t": 3592.013
+  },
+  {
+   "type": "clue",
+   "t": 3627.224
+  },
+  {
+   "type": "clue",
+   "t": 3648.407
+  },
+  {
+   "type": "trending",
+   "t": 3662.008,
+   "topic": "Yamal & Olise Laughed Too Early... Haalands Surprise | Riya Jack ke dhoka dilo | Indian Theft stimulator Auto new update | #viralsherubhai"
+  },
+  {
+   "type": "clue",
+   "t": 3671.378
+  },
+  {
+   "type": "mission_finish",
+   "t": 3687.155
+  },
+  {
+   "type": "clue",
+   "t": 3720.364
+  },
+  {
+   "type": "clue",
+   "t": 3734.996
+  },
+  {
+   "type": "clue",
+   "t": 3756.419
+  },
+  {
+   "type": "mission_finish",
+   "t": 3775.77
+  },
+  {
+   "type": "clue",
+   "t": 3793.286
+  },
+  {
+   "type": "clue",
+   "t": 3803.317
+  },
+  {
+   "type": "clue",
+   "t": 3818.821
+  },
+  {
+   "type": "mission_finish",
+   "t": 3838.771
+  },
+  {
+   "type": "clue",
+   "t": 3863.481
+  },
+  {
+   "type": "clue",
+   "t": 3885.802
+  },
+  {
+   "type": "clue",
+   "t": 3906.881
+  },
+  {
+   "type": "mission_finish",
+   "t": 3924.67
+  },
+  {
+   "type": "clue",
+   "t": 3941.394
+  },
+  {
+   "type": "glitch",
+   "t": 3942.003,
+   "kind": "desktop"
+  },
+  {
+   "type": "clue",
+   "t": 3970.529
+  },
+  {
+   "type": "clue",
+   "t": 3997.142
+  },
+  {
+   "type": "mission_finish",
+   "t": 4034.178
+  },
+  {
+   "type": "clue",
+   "t": 4049.248
+  },
+  {
+   "type": "clue",
+   "t": 4059.777
+  },
+  {
+   "type": "clue",
+   "t": 4075.123
+  },
+  {
+   "type": "mission_finish",
+   "t": 4102.933
+  },
+  {
+   "type": "clue",
+   "t": 4129.722
+  },
+  {
+   "type": "clue",
+   "t": 4158.543
+  },
+  {
+   "type": "clue",
+   "t": 4183.564
+  },
+  {
+   "type": "mission_finish",
+   "t": 4206.021
+  },
+  {
+   "type": "clue",
+   "t": 4231.682
+  },
+  {
+   "type": "clue",
+   "t": 4243.835
+  },
+  {
+   "type": "clue",
+   "t": 4266.568
+  },
+  {
+   "type": "mission_finish",
+   "t": 4282.384
+  },
+  {
+   "type": "clue",
+   "t": 4308.706
+  },
+  {
+   "type": "clue",
+   "t": 4324.016
+  },
+  {
+   "type": "clue",
+   "t": 4334.524
+  },
+  {
+   "type": "mission_finish",
+   "t": 4365.118
+  },
+  {
+   "type": "clue",
+   "t": 4397.38
+  },
+  {
+   "type": "clue",
+   "t": 4406.661
+  },
+  {
+   "type": "clue",
+   "t": 4415.512
+  },
+  {
+   "type": "mission_finish",
+   "t": 4440.298
+  },
+  {
+   "type": "clue",
+   "t": 4452.607
+  },
+  {
+   "type": "clue",
+   "t": 4470.159
+  },
+  {
+   "type": "clue",
+   "t": 4489.999
+  },
+  {
+   "type": "mission_finish",
+   "t": 4508.709
+  },
+  {
+   "type": "clue",
+   "t": 4522.397
+  },
+  {
+   "type": "clue",
+   "t": 4546.287
+  },
+  {
+   "type": "clue",
+   "t": 4571.909
+  },
+  {
+   "type": "mission_finish",
+   "t": 4593.671
+  },
+  {
+   "type": "clue",
+   "t": 4610.864
+  },
+  {
+   "type": "clue",
+   "t": 4626.411
+  },
+  {
+   "type": "clue",
+   "t": 4639.018
+  },
+  {
+   "type": "mission_finish",
+   "t": 4662.516
+  },
+  {
+   "type": "clue",
+   "t": 4679.917
+  },
+  {
+   "type": "clue",
+   "t": 4694.351
+  },
+  {
+   "type": "clue",
+   "t": 4709.298
+  },
+  {
+   "type": "mission_finish",
+   "t": 4735.098
+  },
+  {
+   "type": "clue",
+   "t": 4764.712
+  },
+  {
+   "type": "glitch",
+   "t": 4784.022,
+   "kind": "settings"
+  },
+  {
+   "type": "clue",
+   "t": 4784.891
+  },
+  {
+   "type": "clue",
+   "t": 4800.808
+  },
+  {
+   "type": "mission_finish",
+   "t": 4819.792
+  },
+  {
+   "type": "clue",
+   "t": 4836.478
+  },
+  {
+   "type": "clue",
+   "t": 4845.418
+  },
+  {
+   "type": "clue",
+   "t": 4858.274
+  },
+  {
+   "type": "mission_finish",
+   "t": 4885.326
+  },
+  {
+   "type": "clue",
+   "t": 4918.001
+  },
+  {
+   "type": "clue",
+   "t": 4943.573
+  },
+  {
+   "type": "clue",
+   "t": 4970.922
+  },
+  {
+   "type": "mission_finish",
+   "t": 4990.498
+  },
+  {
+   "type": "clue",
+   "t": 5011.402
+  },
+  {
+   "type": "clue",
+   "t": 5027.617
+  },
+  {
+   "type": "clue",
+   "t": 5039.075
+  },
+  {
+   "type": "mission_finish",
+   "t": 5055.103
+  },
+  {
+   "type": "clue",
+   "t": 5073.255
+  },
+  {
+   "type": "clue",
+   "t": 5087.127
+  },
+  {
+   "type": "clue",
+   "t": 5103.648
+  },
+  {
+   "type": "mission_finish",
+   "t": 5135.796
+  },
+  {
+   "type": "clue",
+   "t": 5160.053
+  },
+  {
+   "type": "clue",
+   "t": 5179.708
+  },
+  {
+   "type": "clue",
+   "t": 5204.878
+  },
+  {
+   "type": "mission_finish",
+   "t": 5225.336
+  },
+  {
+   "type": "clue",
+   "t": 5263.318
+  },
+  {
+   "type": "clue",
+   "t": 5291.409
+  },
+  {
+   "type": "clue",
+   "t": 5306.873
+  },
+  {
+   "type": "mission_finish",
+   "t": 5346.922
+  },
+  {
+   "type": "outro",
+   "t": 5382.514
+  },
+  {
+   "type": "end",
+   "t": 5400.48
+  }
+ ]
+}
