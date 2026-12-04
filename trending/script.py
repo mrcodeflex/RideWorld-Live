@@ -9,7 +9,7 @@ import time
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 LINES = {
-    "Sports": ["Guys, ajke trending e dekhlam: {t}!", "Sports fans der jonno eta ekta boro khobor.",
+    "Sports": ["Guys, আজকে Trending এ দেখলাম : {t}!", "Sports fans দের জন্য এটা একটি বড় খবর .",
                "Apnader ki mone hoy, ki hobe? Chat e likhen!", "Amra kintu ride korte korte shob khobor rakhi."],
     "Movies": ["Guys, movie lover der jonno ajker trending: {t}!", "Apni ki eta dekhsen? Dekhle comment e janan.",
                "Amar to khub dekhte icche korse!", "Ar ha, spoiler dibenna kintu!"],
