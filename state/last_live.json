@@ -1,495 +1,1106 @@
 {
- "date": "2026-12-19T17:11:17.861042Z",
+ "date": "2026-12-21T21:59:25.855830Z",
  "video_id": null,
- "game": "taxi",
- "city": "newyork",
- "minutes": 100,
+ "game": "treasure",
+ "city": "dhaka",
+ "minutes": 120,
  "video_offset": 6.0,
  "restarts": 0,
  "topics": [
-  "frosinone vs lazio",
-  "nvidia share price outlook 2031",
-  "Avengers: Doomsday Conquers All-Time U.S. Preview Record With $75M; Dune 3 Rises To $20M"
+  "sunderland a.f.c. vs crystal palace f.c. standings",
+  "Timothe Chalamet calls for AI guardrails during Saturday Night Live end speech",
+  "The security nightmare hiding inside OpenAI's Skydive"
  ],
  "events": [
   {
    "type": "game",
-   "t": 2.101,
-   "name": "taxi"
+   "t": 1.472,
+   "name": "treasure"
+  },
+  {
+   "type": "clue",
+   "t": 14.399
   },
   {
    "type": "quality",
-   "t": 16.934,
+   "t": 16.337,
    "step": 1,
-   "fps": 6
+   "fps": 14
   },
   {
-   "type": "quality",
-   "t": 31.933,
-   "step": 2,
-   "fps": 11
+   "type": "clue",
+   "t": 40.711
   },
   {
-   "type": "quality",
-   "t": 47.17,
-   "step": 3,
-   "fps": 12
+   "type": "clue",
+   "t": 63.533
   },
   {
    "type": "mission_finish",
-   "t": 64.695
+   "t": 80.548
   },
   {
-   "type": "crash",
-   "t": 79.949
+   "type": "clue",
+   "t": 108.875
   },
   {
-   "type": "mission_finish",
-   "t": 124.58
+   "type": "clue",
+   "t": 122.66
   },
   {
-   "type": "crash",
-   "t": 141.174
-  },
-  {
-   "type": "crash",
-   "t": 179.563
-  },
-  {
-   "type": "quality",
-   "t": 187.933,
-   "step": 4,
-   "fps": 17
+   "type": "clue",
+   "t": 139.06
   },
   {
    "type": "mission_finish",
-   "t": 193.793
+   "t": 163.044
   },
   {
-   "type": "quality",
-   "t": 221.086,
-   "step": 5,
-   "fps": 17
+   "type": "clue",
+   "t": 172.749
   },
   {
-   "type": "crash",
-   "t": 242.573
+   "type": "clue",
+   "t": 196.861
+  },
+  {
+   "type": "clue",
+   "t": 217.604
   },
   {
    "type": "mission_finish",
-   "t": 254.763
+   "t": 237.241
+  },
+  {
+   "type": "clue",
+   "t": 259.372
+  },
+  {
+   "type": "clue",
+   "t": 282.586
+  },
+  {
+   "type": "clue",
+   "t": 293.968
   },
   {
    "type": "glitch",
-   "t": 265.017,
-   "kind": "browser"
+   "t": 301.01,
+   "kind": "channel"
   },
   {
    "type": "mission_finish",
-   "t": 319.052
+   "t": 321.533
+  },
+  {
+   "type": "clue",
+   "t": 335.834
+  },
+  {
+   "type": "clue",
+   "t": 348.749
+  },
+  {
+   "type": "clue",
+   "t": 367.866
   },
   {
    "type": "mission_finish",
-   "t": 380.141
+   "t": 388.1
+  },
+  {
+   "type": "clue",
+   "t": 416.801
+  },
+  {
+   "type": "clue",
+   "t": 430.732
+  },
+  {
+   "type": "clue",
+   "t": 442.485
   },
   {
    "type": "mission_finish",
-   "t": 443.582
+   "t": 472.747
+  },
+  {
+   "type": "clue",
+   "t": 512.051
+  },
+  {
+   "type": "clue",
+   "t": 541.978
+  },
+  {
+   "type": "clue",
+   "t": 565.112
   },
   {
    "type": "mission_finish",
-   "t": 508.763
+   "t": 582.573
+  },
+  {
+   "type": "clue",
+   "t": 607.956
+  },
+  {
+   "type": "clue",
+   "t": 619.022
+  },
+  {
+   "type": "clue",
+   "t": 636.605
   },
   {
    "type": "mission_finish",
-   "t": 572.94
+   "t": 653.379
+  },
+  {
+   "type": "clue",
+   "t": 690.321
+  },
+  {
+   "type": "clue",
+   "t": 707.856
+  },
+  {
+   "type": "clue",
+   "t": 720.585
   },
   {
    "type": "mission_finish",
-   "t": 632.453
+   "t": 748.466
+  },
+  {
+   "type": "clue",
+   "t": 780.285
+  },
+  {
+   "type": "clue",
+   "t": 798.394
+  },
+  {
+   "type": "clue",
+   "t": 817.901
   },
   {
    "type": "mission_finish",
-   "t": 692.387
+   "t": 851.324
+  },
+  {
+   "type": "clue",
+   "t": 884.795
+  },
+  {
+   "type": "clue",
+   "t": 894.882
+  },
+  {
+   "type": "clue",
+   "t": 908.344
   },
   {
    "type": "mission_finish",
-   "t": 753.499
+   "t": 932.179
   },
   {
-   "type": "mission_finish",
-   "t": 818.3
+   "type": "clue",
+   "t": 957.15
   },
   {
-   "type": "mission_finish",
-   "t": 877.07
+   "type": "clue",
+   "t": 973.065
+  },
+  {
+   "type": "clue",
+   "t": 992.991
   },
   {
    "type": "glitch",
-   "t": 882.025,
-   "kind": "map"
+   "t": 1015.018,
+   "kind": "glitchscreen"
   },
   {
    "type": "mission_finish",
-   "t": 941.315
+   "t": 1026.258
+  },
+  {
+   "type": "clue",
+   "t": 1053.821
+  },
+  {
+   "type": "clue",
+   "t": 1070.816
+  },
+  {
+   "type": "clue",
+   "t": 1083.127
   },
   {
    "type": "mission_finish",
-   "t": 1002.747
+   "t": 1098.753
+  },
+  {
+   "type": "clue",
+   "t": 1120.392
+  },
+  {
+   "type": "clue",
+   "t": 1150.11
+  },
+  {
+   "type": "clue",
+   "t": 1165.65
   },
   {
    "type": "mission_finish",
-   "t": 1066.103
+   "t": 1185.9
   },
   {
-   "type": "crash",
-   "t": 1115.836
+   "type": "clue",
+   "t": 1220.584
   },
   {
-   "type": "mission_finish",
-   "t": 1129.553
+   "type": "clue",
+   "t": 1243.332
   },
   {
-   "type": "crash",
-   "t": 1147.808
-  },
-  {
-   "type": "mission_finish",
-   "t": 1194.349
+   "type": "clue",
+   "t": 1253.779
   },
   {
    "type": "mission_finish",
-   "t": 1257.999
+   "t": 1275.764
+  },
+  {
+   "type": "clue",
+   "t": 1299.886
+  },
+  {
+   "type": "clue",
+   "t": 1318.453
+  },
+  {
+   "type": "clue",
+   "t": 1330.503
   },
   {
    "type": "mission_finish",
-   "t": 1318.511
+   "t": 1360.714
   },
   {
-   "type": "crash",
-   "t": 1370.245
+   "type": "clue",
+   "t": 1391.099
   },
   {
-   "type": "mission_finish",
-   "t": 1384.825
+   "type": "clue",
+   "t": 1413.633
   },
   {
-   "type": "mission_finish",
-   "t": 1441.805
-  },
-  {
-   "type": "mission_finish",
-   "t": 1504.038
-  },
-  {
-   "type": "crash",
-   "t": 1521.087
+   "type": "clue",
+   "t": 1433.309
   },
   {
    "type": "mission_finish",
-   "t": 1568.834
+   "t": 1456.07
+  },
+  {
+   "type": "clue",
+   "t": 1473.339
+  },
+  {
+   "type": "clue",
+   "t": 1491.746
+  },
+  {
+   "type": "clue",
+   "t": 1514.563
   },
   {
    "type": "mission_finish",
-   "t": 1630.347
+   "t": 1544.322
+  },
+  {
+   "type": "clue",
+   "t": 1559.185
+  },
+  {
+   "type": "clue",
+   "t": 1579.603
+  },
+  {
+   "type": "clue",
+   "t": 1595.54
   },
   {
    "type": "mission_finish",
-   "t": 1693.468
+   "t": 1620.435
+  },
+  {
+   "type": "clue",
+   "t": 1647.708
+  },
+  {
+   "type": "clue",
+   "t": 1664.606
+  },
+  {
+   "type": "clue",
+   "t": 1684.4
   },
   {
    "type": "mission_finish",
-   "t": 1753.376
+   "t": 1714.903
+  },
+  {
+   "type": "clue",
+   "t": 1750.627
+  },
+  {
+   "type": "clue",
+   "t": 1763.443
+  },
+  {
+   "type": "clue",
+   "t": 1782.697
   },
   {
    "type": "mission_finish",
-   "t": 1812.243
+   "t": 1802.807
   },
   {
-   "type": "mission_finish",
-   "t": 1872.623
+   "type": "clue",
+   "t": 1830.858
   },
   {
    "type": "glitch",
-   "t": 1908.027,
-   "kind": "desktop"
-  },
-  {
-   "type": "mission_finish",
-   "t": 1930.272
-  },
-  {
-   "type": "crash",
-   "t": 1977.976
-  },
-  {
-   "type": "mission_finish",
-   "t": 2000.174
-  },
-  {
-   "type": "crash",
-   "t": 2051.414
-  },
-  {
-   "type": "mission_finish",
-   "t": 2064.899
-  },
-  {
-   "type": "trending",
-   "t": 2086.025,
-   "topic": "frosinone vs lazio | nvidia share price outlook 2031"
-  },
-  {
-   "type": "mission_finish",
-   "t": 2121.802
-  },
-  {
-   "type": "game",
-   "t": 2171.996,
-   "name": "bike"
-  },
-  {
-   "type": "crash",
-   "t": 2211.64
-  },
-  {
-   "type": "glitch",
-   "t": 2626.031,
-   "kind": "trending"
-  },
-  {
-   "type": "crash",
-   "t": 2803.634
-  },
-  {
-   "type": "crash",
-   "t": 2912.748
-  },
-  {
-   "type": "glitch",
-   "t": 3021.013,
+   "t": 1833.022,
    "kind": "settings"
   },
   {
-   "type": "glitch",
-   "t": 3231.019,
-   "kind": "notify"
+   "type": "clue",
+   "t": 1849.476
+  },
+  {
+   "type": "clue",
+   "t": 1871.489
   },
   {
    "type": "mission_finish",
-   "t": 3239.624
+   "t": 1890.206
   },
   {
-   "type": "crash",
-   "t": 3268.081
+   "type": "clue",
+   "t": 1899.205
   },
   {
-   "type": "crash",
-   "t": 3303.564
+   "type": "clue",
+   "t": 1920.328
   },
   {
-   "type": "crash",
-   "t": 3343.047
+   "type": "clue",
+   "t": 1929.189
   },
   {
    "type": "mission_finish",
-   "t": 3619.969
+   "t": 1951.127
   },
   {
-   "type": "game",
-   "t": 3902.701,
-   "name": "taxi"
+   "type": "clue",
+   "t": 1988.549
   },
   {
    "type": "trending",
-   "t": 3911.046,
-   "topic": "nvidia share price outlook 2031 | Avengers: Doomsday Conquers All-Time U.S. Preview Record With $75M; Dune 3 Rises To $20M"
+   "t": 2000.009,
+   "topic": "sunderland a.f.c. vs crystal palace f.c. standings | Timothe Chalamet calls for AI guardrails during Saturday Night Live end speech"
   },
   {
-   "type": "crash",
-   "t": 3917.14
+   "type": "clue",
+   "t": 2000.866
   },
   {
-   "type": "mission_finish",
-   "t": 3966.873
-  },
-  {
-   "type": "mission_finish",
-   "t": 4027.868
+   "type": "clue",
+   "t": 2018.65
   },
   {
    "type": "mission_finish",
-   "t": 4084.757
+   "t": 2044.198
+  },
+  {
+   "type": "clue",
+   "t": 2065.474
+  },
+  {
+   "type": "clue",
+   "t": 2082.317
+  },
+  {
+   "type": "clue",
+   "t": 2098.934
   },
   {
    "type": "mission_finish",
-   "t": 4148.655
+   "t": 2117.666
+  },
+  {
+   "type": "clue",
+   "t": 2145.727
+  },
+  {
+   "type": "clue",
+   "t": 2172.047
+  },
+  {
+   "type": "clue",
+   "t": 2194.894
   },
   {
    "type": "mission_finish",
-   "t": 4208.999
+   "t": 2214.731
+  },
+  {
+   "type": "clue",
+   "t": 2225.044
+  },
+  {
+   "type": "clue",
+   "t": 2246.25
+  },
+  {
+   "type": "clue",
+   "t": 2263.866
   },
   {
    "type": "mission_finish",
-   "t": 4274.275
+   "t": 2290.145
   },
   {
-   "type": "crash",
-   "t": 4288.008
+   "type": "clue",
+   "t": 2316.256
+  },
+  {
+   "type": "clue",
+   "t": 2328.205
+  },
+  {
+   "type": "clue",
+   "t": 2337.112
   },
   {
    "type": "mission_finish",
-   "t": 4335.657
+   "t": 2355.003
+  },
+  {
+   "type": "clue",
+   "t": 2383.726
   },
   {
    "type": "glitch",
-   "t": 4360.008,
-   "kind": "browser"
+   "t": 2397.038,
+   "kind": "telegram"
+  },
+  {
+   "type": "clue",
+   "t": 2405.991
+  },
+  {
+   "type": "clue",
+   "t": 2423.966
+  },
+  {
+   "type": "mission_finish",
+   "t": 2456.106
+  },
+  {
+   "type": "clue",
+   "t": 2491.03
+  },
+  {
+   "type": "clue",
+   "t": 2507.617
+  },
+  {
+   "type": "clue",
+   "t": 2519.232
+  },
+  {
+   "type": "game",
+   "t": 2527.044,
+   "name": "bike"
+  },
+  {
+   "type": "quality",
+   "t": 2542.334,
+   "step": 2,
+   "fps": 14
+  },
+  {
+   "type": "quality",
+   "t": 2557.532,
+   "step": 3,
+   "fps": 14
   },
   {
    "type": "crash",
-   "t": 4386.561
-  },
-  {
-   "type": "mission_finish",
-   "t": 4402.003
-  },
-  {
-   "type": "mission_finish",
-   "t": 4461.603
-  },
-  {
-   "type": "mission_finish",
-   "t": 4519.866
-  },
-  {
-   "type": "mission_finish",
-   "t": 4581.03
-  },
-  {
-   "type": "mission_finish",
-   "t": 4641.977
-  },
-  {
-   "type": "mission_finish",
-   "t": 4700.043
-  },
-  {
-   "type": "mission_finish",
-   "t": 4760.093
-  },
-  {
-   "type": "mission_finish",
-   "t": 4822.355
+   "t": 2737.14
   },
   {
    "type": "crash",
-   "t": 4872.334
-  },
-  {
-   "type": "mission_finish",
-   "t": 4886.346
-  },
-  {
-   "type": "mission_finish",
-   "t": 4947.536
-  },
-  {
-   "type": "mission_finish",
-   "t": 5008.272
-  },
-  {
-   "type": "mission_finish",
-   "t": 5067.609
+   "t": 2746.713
   },
   {
    "type": "crash",
-   "t": 5085.28
+   "t": 2792.434
   },
   {
-   "type": "mission_finish",
-   "t": 5131.409
+   "type": "crash",
+   "t": 2874.465
   },
   {
-   "type": "mission_finish",
-   "t": 5191.299
+   "type": "crash",
+   "t": 2978.545
   },
   {
-   "type": "mission_finish",
-   "t": 5251.176
-  },
-  {
-   "type": "mission_finish",
-   "t": 5309.783
+   "type": "crash",
+   "t": 3068.778
   },
   {
    "type": "glitch",
-   "t": 5326.043,
-   "kind": "notify"
-  },
-  {
-   "type": "mission_finish",
-   "t": 5370.893
+   "t": 3122.004,
+   "kind": "comments"
   },
   {
    "type": "crash",
-   "t": 5388.983
+   "t": 3380.779
   },
   {
-   "type": "mission_finish",
-   "t": 5436.412
+   "type": "glitch",
+   "t": 3514.028,
+   "kind": "settings"
   },
   {
-   "type": "crash",
-   "t": 5452.261
-  },
-  {
-   "type": "mission_finish",
-   "t": 5499.528
-  },
-  {
-   "type": "crash",
-   "t": 5514.249
-  },
-  {
-   "type": "mission_finish",
-   "t": 5561.81
+   "type": "trending",
+   "t": 3689.043,
+   "topic": "Timothe Chalamet calls for AI guardrails during Saturday Night Live end speech | The security nightmare hiding inside OpenAI's Skydive"
   },
   {
    "type": "crash",
-   "t": 5604.705
+   "t": 3723.204
+  },
+  {
+   "type": "crash",
+   "t": 3832.544
+  },
+  {
+   "type": "glitch",
+   "t": 3918.019,
+   "kind": "glitchscreen"
+  },
+  {
+   "type": "crash",
+   "t": 4150.438
+  },
+  {
+   "type": "crash",
+   "t": 4195.865
   },
   {
    "type": "mission_finish",
-   "t": 5627.523
+   "t": 4234.017
   },
   {
    "type": "mission_finish",
-   "t": 5683.375
+   "t": 4560.072
+  },
+  {
+   "type": "game",
+   "t": 4682.656,
+   "name": "treasure"
+  },
+  {
+   "type": "clue",
+   "t": 4695.382
+  },
+  {
+   "type": "clue",
+   "t": 4710.113
+  },
+  {
+   "type": "clue",
+   "t": 4728.394
   },
   {
    "type": "mission_finish",
-   "t": 5739.66
+   "t": 4758.092
+  },
+  {
+   "type": "clue",
+   "t": 4783.922
+  },
+  {
+   "type": "glitch",
+   "t": 4787.015,
+   "kind": "desktop"
+  },
+  {
+   "type": "clue",
+   "t": 4799.758
+  },
+  {
+   "type": "clue",
+   "t": 4814.14
   },
   {
    "type": "mission_finish",
-   "t": 5804.219
+   "t": 4839.753
+  },
+  {
+   "type": "clue",
+   "t": 4874.355
+  },
+  {
+   "type": "clue",
+   "t": 4884.428
+  },
+  {
+   "type": "clue",
+   "t": 4901.584
   },
   {
    "type": "mission_finish",
-   "t": 5864.327
+   "t": 4928.92
+  },
+  {
+   "type": "clue",
+   "t": 4957.805
+  },
+  {
+   "type": "clue",
+   "t": 4977.193
+  },
+  {
+   "type": "clue",
+   "t": 4989.807
   },
   {
    "type": "mission_finish",
-   "t": 5925.828
+   "t": 5020.23
+  },
+  {
+   "type": "clue",
+   "t": 5050.633
+  },
+  {
+   "type": "clue",
+   "t": 5074.164
+  },
+  {
+   "type": "clue",
+   "t": 5096.354
+  },
+  {
+   "type": "mission_finish",
+   "t": 5127.126
+  },
+  {
+   "type": "clue",
+   "t": 5151.798
+  },
+  {
+   "type": "clue",
+   "t": 5179.384
+  },
+  {
+   "type": "clue",
+   "t": 5203.372
+  },
+  {
+   "type": "mission_finish",
+   "t": 5230.148
+  },
+  {
+   "type": "glitch",
+   "t": 5259.009,
+   "kind": "map"
+  },
+  {
+   "type": "clue",
+   "t": 5260.478
+  },
+  {
+   "type": "clue",
+   "t": 5277.315
+  },
+  {
+   "type": "clue",
+   "t": 5292.903
+  },
+  {
+   "type": "mission_finish",
+   "t": 5329.455
+  },
+  {
+   "type": "clue",
+   "t": 5360.126
+  },
+  {
+   "type": "clue",
+   "t": 5380.084
+  },
+  {
+   "type": "clue",
+   "t": 5406.441
+  },
+  {
+   "type": "trending",
+   "t": 5432.019,
+   "topic": "The security nightmare hiding inside OpenAI's Skydive | sunderland a.f.c. vs crystal palace f.c. standings"
+  },
+  {
+   "type": "mission_finish",
+   "t": 5434.483
+  },
+  {
+   "type": "clue",
+   "t": 5457.764
+  },
+  {
+   "type": "clue",
+   "t": 5477.911
+  },
+  {
+   "type": "clue",
+   "t": 5488.545
+  },
+  {
+   "type": "mission_finish",
+   "t": 5507.85
+  },
+  {
+   "type": "clue",
+   "t": 5536.971
+  },
+  {
+   "type": "clue",
+   "t": 5562.935
+  },
+  {
+   "type": "clue",
+   "t": 5588.134
+  },
+  {
+   "type": "mission_finish",
+   "t": 5609.648
+  },
+  {
+   "type": "clue",
+   "t": 5622.754
+  },
+  {
+   "type": "clue",
+   "t": 5641.305
+  },
+  {
+   "type": "clue",
+   "t": 5659.737
+  },
+  {
+   "type": "mission_finish",
+   "t": 5681.59
+  },
+  {
+   "type": "clue",
+   "t": 5701.719
+  },
+  {
+   "type": "clue",
+   "t": 5727.792
+  },
+  {
+   "type": "clue",
+   "t": 5738.45
+  },
+  {
+   "type": "mission_finish",
+   "t": 5758.322
+  },
+  {
+   "type": "clue",
+   "t": 5775.534
+  },
+  {
+   "type": "clue",
+   "t": 5802.569
+  },
+  {
+   "type": "clue",
+   "t": 5818.083
+  },
+  {
+   "type": "mission_finish",
+   "t": 5843.837
+  },
+  {
+   "type": "clue",
+   "t": 5873.928
+  },
+  {
+   "type": "clue",
+   "t": 5903.114
+  },
+  {
+   "type": "clue",
+   "t": 5913.238
+  },
+  {
+   "type": "mission_finish",
+   "t": 5933.012
+  },
+  {
+   "type": "clue",
+   "t": 5961.861
+  },
+  {
+   "type": "clue",
+   "t": 5981.247
+  },
+  {
+   "type": "clue",
+   "t": 6000.45
+  },
+  {
+   "type": "mission_finish",
+   "t": 6016.776
+  },
+  {
+   "type": "clue",
+   "t": 6051.47
+  },
+  {
+   "type": "clue",
+   "t": 6061.774
+  },
+  {
+   "type": "clue",
+   "t": 6072.389
+  },
+  {
+   "type": "mission_finish",
+   "t": 6095.285
+  },
+  {
+   "type": "clue",
+   "t": 6117.179
+  },
+  {
+   "type": "clue",
+   "t": 6130.402
+  },
+  {
+   "type": "clue",
+   "t": 6143.738
+  },
+  {
+   "type": "mission_finish",
+   "t": 6181.753
+  },
+  {
+   "type": "clue",
+   "t": 6189.387
+  },
+  {
+   "type": "clue",
+   "t": 6207.614
+  },
+  {
+   "type": "clue",
+   "t": 6228.437
+  },
+  {
+   "type": "mission_finish",
+   "t": 6245.533
+  },
+  {
+   "type": "clue",
+   "t": 6273.613
+  },
+  {
+   "type": "clue",
+   "t": 6297.097
+  },
+  {
+   "type": "clue",
+   "t": 6319.777
+  },
+  {
+   "type": "mission_finish",
+   "t": 6346.332
+  },
+  {
+   "type": "clue",
+   "t": 6380.792
+  },
+  {
+   "type": "clue",
+   "t": 6390.186
+  },
+  {
+   "type": "clue",
+   "t": 6410.56
+  },
+  {
+   "type": "mission_finish",
+   "t": 6435.707
+  },
+  {
+   "type": "clue",
+   "t": 6461.348
+  },
+  {
+   "type": "clue",
+   "t": 6476.07
+  },
+  {
+   "type": "clue",
+   "t": 6494.046
+  },
+  {
+   "type": "mission_finish",
+   "t": 6523.796
+  },
+  {
+   "type": "clue",
+   "t": 6545.418
+  },
+  {
+   "type": "clue",
+   "t": 6557.197
+  },
+  {
+   "type": "clue",
+   "t": 6573.833
+  },
+  {
+   "type": "glitch",
+   "t": 6584.021,
+   "kind": "telegram"
+  },
+  {
+   "type": "mission_finish",
+   "t": 6594.152
+  },
+  {
+   "type": "clue",
+   "t": 6630.725
+  },
+  {
+   "type": "clue",
+   "t": 6657.897
+  },
+  {
+   "type": "clue",
+   "t": 6681.796
+  },
+  {
+   "type": "mission_finish",
+   "t": 6701.814
+  },
+  {
+   "type": "clue",
+   "t": 6719.055
+  },
+  {
+   "type": "clue",
+   "t": 6728.607
+  },
+  {
+   "type": "clue",
+   "t": 6738.705
+  },
+  {
+   "type": "mission_finish",
+   "t": 6765.281
+  },
+  {
+   "type": "clue",
+   "t": 6793.176
+  },
+  {
+   "type": "clue",
+   "t": 6807.017
+  },
+  {
+   "type": "clue",
+   "t": 6821.743
+  },
+  {
+   "type": "mission_finish",
+   "t": 6855.991
+  },
+  {
+   "type": "clue",
+   "t": 6879.963
+  },
+  {
+   "type": "clue",
+   "t": 6900.805
+  },
+  {
+   "type": "clue",
+   "t": 6927.193
+  },
+  {
+   "type": "mission_finish",
+   "t": 6954.972
+  },
+  {
+   "type": "clue",
+   "t": 6976.042
+  },
+  {
+   "type": "clue",
+   "t": 6996.151
+  },
+  {
+   "type": "clue",
+   "t": 7012.814
+  },
+  {
+   "type": "mission_finish",
+   "t": 7032.111
+  },
+  {
+   "type": "clue",
+   "t": 7060.347
+  },
+  {
+   "type": "clue",
+   "t": 7071.053
+  },
+  {
+   "type": "clue",
+   "t": 7102.348
+  },
+  {
+   "type": "mission_finish",
+   "t": 7137.769
+  },
+  {
+   "type": "clue",
+   "t": 7154.331
+  },
+  {
+   "type": "clue",
+   "t": 7173.111
   },
   {
    "type": "outro",
-   "t": 5982.536
+   "t": 7182.518
   },
   {
    "type": "end",
-   "t": 6000.2
+   "t": 7200.257
   }
  ]
 }
