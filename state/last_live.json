@@ -1,922 +1,823 @@
 {
- "date": "2026-12-24T01:04:20.149172Z",
+ "date": "2026-12-28T03:37:49.797697Z",
  "video_id": null,
- "game": "taxi",
- "city": "newyork",
- "minutes": 115,
+ "game": "cricket",
+ "city": "tokyo",
+ "minutes": 93,
  "video_offset": 6.0,
  "restarts": 0,
  "topics": [
-  "olympiacos vs aek",
-  "heated rivalry season 2",
-  "iPhone 20 Pro: Three new features coming next year"
+  "coventry city fc vs chelsea f.c. standings",
+  "harry potter series voldemort actor",
+  "2027 QD-OLED monitor panels to hit up to 5K or 1100Hz"
  ],
  "events": [
   {
    "type": "game",
-   "t": 6.097,
-   "name": "taxi"
+   "t": 2.166,
+   "name": "cricket"
   },
   {
    "type": "quality",
-   "t": 20.934,
+   "t": 17.118,
    "step": 1,
-   "fps": 6
+   "fps": 9
   },
   {
-   "type": "crash",
-   "t": 27.249
+   "type": "four",
+   "t": 28.098
+  },
+  {
+   "type": "six",
+   "t": 38.151
+  },
+  {
+   "type": "six",
+   "t": 59.053
+  },
+  {
+   "type": "wicket",
+   "t": 72.593
+  },
+  {
+   "type": "six",
+   "t": 82.529
+  },
+  {
+   "type": "six",
+   "t": 127.458
+  },
+  {
+   "type": "glitch",
+   "t": 147.004,
+   "kind": "comments"
+  },
+  {
+   "type": "four",
+   "t": 151.123
+  },
+  {
+   "type": "wicket",
+   "t": 174.252
+  },
+  {
+   "type": "six",
+   "t": 196.117
+  },
+  {
+   "type": "four",
+   "t": 247.889
+  },
+  {
+   "type": "wicket",
+   "t": 254.522
+  },
+  {
+   "type": "six",
+   "t": 264.725
+  },
+  {
+   "type": "four",
+   "t": 287.858
+  },
+  {
+   "type": "four",
+   "t": 352.684
+  },
+  {
+   "type": "wicket",
+   "t": 359.138
+  },
+  {
+   "type": "four",
+   "t": 371.792
+  },
+  {
+   "type": "four",
+   "t": 401.534
+  },
+  {
+   "type": "four",
+   "t": 424.434
+  },
+  {
+   "type": "mission_finish",
+   "t": 424.434
+  },
+  {
+   "type": "four",
+   "t": 454.514
+  },
+  {
+   "type": "six",
+   "t": 464.451
+  },
+  {
+   "type": "wicket",
+   "t": 512.783
+  },
+  {
+   "type": "four",
+   "t": 525.231
+  },
+  {
+   "type": "four",
+   "t": 548.892
+  },
+  {
+   "type": "six",
+   "t": 558.913
+  },
+  {
+   "type": "six",
+   "t": 568.774
+  },
+  {
+   "type": "four",
+   "t": 592.557
+  },
+  {
+   "type": "four",
+   "t": 647.839
+  },
+  {
+   "type": "mission_finish",
+   "t": 647.839
+  },
+  {
+   "type": "four",
+   "t": 660.198
+  },
+  {
+   "type": "four",
+   "t": 672.695
+  },
+  {
+   "type": "four",
+   "t": 685.152
+  },
+  {
+   "type": "four",
+   "t": 733.433
+  },
+  {
+   "type": "six",
+   "t": 760.769
+  },
+  {
+   "type": "glitch",
+   "t": 771.036,
+   "kind": "channel"
+  },
+  {
+   "type": "wicket",
+   "t": 779.568
+  },
+  {
+   "type": "six",
+   "t": 821.791
+  },
+  {
+   "type": "four",
+   "t": 835.315
+  },
+  {
+   "type": "wicket",
+   "t": 841.832
+  },
+  {
+   "type": "four",
+   "t": 864.734
+  },
+  {
+   "type": "four",
+   "t": 896.913
+  },
+  {
+   "type": "mission_finish",
+   "t": 896.914
+  },
+  {
+   "type": "six",
+   "t": 906.697
+  },
+  {
+   "type": "four",
+   "t": 930.376
+  },
+  {
+   "type": "wicket",
+   "t": 936.982
+  },
+  {
+   "type": "four",
+   "t": 959.849
+  },
+  {
+   "type": "six",
+   "t": 980.309
+  },
+  {
+   "type": "wicket",
+   "t": 986.778
+  },
+  {
+   "type": "wicket",
+   "t": 999.745
+  },
+  {
+   "type": "wicket",
+   "t": 1006.165
+  },
+  {
+   "type": "six",
+   "t": 1022.765
+  },
+  {
+   "type": "wicket",
+   "t": 1029.131
+  },
+  {
+   "type": "four",
+   "t": 1072.047
+  },
+  {
+   "type": "six",
+   "t": 1092.352
+  },
+  {
+   "type": "six",
+   "t": 1112.704
+  },
+  {
+   "type": "four",
+   "t": 1135.818
+  },
+  {
+   "type": "four",
+   "t": 1159.365
+  },
+  {
+   "type": "six",
+   "t": 1169.23
+  },
+  {
+   "type": "mission_finish",
+   "t": 1169.231
+  },
+  {
+   "type": "wicket",
+   "t": 1197.989
+  },
+  {
+   "type": "wicket",
+   "t": 1211.131
+  },
+  {
+   "type": "wicket",
+   "t": 1239.339
+  },
+  {
+   "type": "four",
+   "t": 1300.213
+  },
+  {
+   "type": "six",
+   "t": 1310.162
+  },
+  {
+   "type": "four",
+   "t": 1333.397
+  },
+  {
+   "type": "four",
+   "t": 1345.905
+  },
+  {
+   "type": "four",
+   "t": 1402.665
+  },
+  {
+   "type": "six",
+   "t": 1412.668
+  },
+  {
+   "type": "six",
+   "t": 1422.623
+  },
+  {
+   "type": "six",
+   "t": 1432.465
+  },
+  {
+   "type": "wicket",
+   "t": 1445.604
+  },
+  {
+   "type": "four",
+   "t": 1479.282
+  },
+  {
+   "type": "four",
+   "t": 1502.487
+  },
+  {
+   "type": "mission_finish",
+   "t": 1502.487
+  },
+  {
+   "type": "four",
+   "t": 1532.613
+  },
+  {
+   "type": "four",
+   "t": 1545.056
+  },
+  {
+   "type": "four",
+   "t": 1564.773
+  },
+  {
+   "type": "six",
+   "t": 1609.082
+  },
+  {
+   "type": "four",
+   "t": 1621.673
+  },
+  {
+   "type": "wicket",
+   "t": 1628.154
+  },
+  {
+   "type": "four",
+   "t": 1640.802
+  },
+  {
+   "type": "four",
+   "t": 1681.399
+  },
+  {
+   "type": "wicket",
+   "t": 1705.679
+  },
+  {
+   "type": "mission_finish",
+   "t": 1716.222
+  },
+  {
+   "type": "four",
+   "t": 1739.408
+  },
+  {
+   "type": "four",
+   "t": 1779.783
+  },
+  {
+   "type": "wicket",
+   "t": 1797.339
+  },
+  {
+   "type": "four",
+   "t": 1831.678
+  },
+  {
+   "type": "six",
+   "t": 1841.792
+  },
+  {
+   "type": "wicket",
+   "t": 1848.493
+  },
+  {
+   "type": "four",
+   "t": 1860.971
+  },
+  {
+   "type": "four",
+   "t": 1897.152
+  },
+  {
+   "type": "wicket",
+   "t": 1914.603
+  },
+  {
+   "type": "glitch",
+   "t": 1941.038,
+   "kind": "trending"
+  },
+  {
+   "type": "four",
+   "t": 1976.648
+  },
+  {
+   "type": "game",
+   "t": 1980.492,
+   "name": "bike"
   },
   {
    "type": "quality",
-   "t": 35.933,
+   "t": 1991.118,
    "step": 2,
    "fps": 11
   },
   {
    "type": "quality",
-   "t": 51.145,
+   "t": 2006.372,
    "step": 3,
-   "fps": 11
+   "fps": 10
   },
   {
    "type": "quality",
-   "t": 65.933,
+   "t": 2021.12,
    "step": 4,
-   "fps": 16
-  },
-  {
-   "type": "mission_finish",
-   "t": 74.361
-  },
-  {
-   "type": "mission_finish",
-   "t": 134.241
-  },
-  {
-   "type": "mission_finish",
-   "t": 195.406
-  },
-  {
-   "type": "glitch",
-   "t": 218.038,
-   "kind": "trending"
-  },
-  {
-   "type": "mission_finish",
-   "t": 263.87
-  },
-  {
-   "type": "mission_finish",
-   "t": 329.084
+   "fps": 14
   },
   {
    "type": "quality",
-   "t": 336.099,
+   "t": 2036.299,
    "step": 5,
-   "fps": 17
+   "fps": 14
   },
   {
-   "type": "mission_finish",
-   "t": 388.71
-  },
-  {
-   "type": "crash",
-   "t": 443.994
-  },
-  {
-   "type": "mission_finish",
-   "t": 456.175
-  },
-  {
-   "type": "mission_finish",
-   "t": 515.455
-  },
-  {
-   "type": "mission_finish",
-   "t": 575.312
-  },
-  {
-   "type": "mission_finish",
-   "t": 634.036
-  },
-  {
-   "type": "mission_finish",
-   "t": 698.366
-  },
-  {
-   "type": "mission_finish",
-   "t": 758.004
+   "type": "trending",
+   "t": 2138.051,
+   "topic": "coventry city fc vs chelsea f.c. standings | harry potter series voldemort actor"
   },
   {
    "type": "crash",
-   "t": 774.251
-  },
-  {
-   "type": "mission_finish",
-   "t": 824.08
-  },
-  {
-   "type": "mission_finish",
-   "t": 885.091
-  },
-  {
-   "type": "crash",
-   "t": 943.094
-  },
-  {
-   "type": "mission_finish",
-   "t": 946.733
-  },
-  {
-   "type": "mission_finish",
-   "t": 1006.527
-  },
-  {
-   "type": "mission_finish",
-   "t": 1064.798
+   "t": 2385.168
   },
   {
    "type": "glitch",
-   "t": 1102.004,
+   "t": 2408.056,
+   "kind": "notify"
+  },
+  {
+   "type": "crash",
+   "t": 2581.143
+  },
+  {
+   "type": "crash",
+   "t": 2598.811
+  },
+  {
+   "type": "crash",
+   "t": 2732.671
+  },
+  {
+   "type": "mission_finish",
+   "t": 2754.808
+  },
+  {
+   "type": "glitch",
+   "t": 2832.039,
+   "kind": "settings"
+  },
+  {
+   "type": "glitch",
+   "t": 3042.049,
    "kind": "browser"
   },
   {
    "type": "mission_finish",
-   "t": 1125.405
+   "t": 3077.727
   },
   {
    "type": "crash",
-   "t": 1181.181
+   "t": 3142.994
   },
   {
    "type": "mission_finish",
-   "t": 1196.165
-  },
-  {
-   "type": "mission_finish",
-   "t": 1264.469
-  },
-  {
-   "type": "mission_finish",
-   "t": 1329.526
-  },
-  {
-   "type": "crash",
-   "t": 1379.792
-  },
-  {
-   "type": "mission_finish",
-   "t": 1391.944
-  },
-  {
-   "type": "mission_finish",
-   "t": 1452.87
-  },
-  {
-   "type": "mission_finish",
-   "t": 1514.671
-  },
-  {
-   "type": "mission_finish",
-   "t": 1576.421
-  },
-  {
-   "type": "mission_finish",
-   "t": 1640.394
-  },
-  {
-   "type": "crash",
-   "t": 1691.629
-  },
-  {
-   "type": "mission_finish",
-   "t": 1706.178
-  },
-  {
-   "type": "mission_finish",
-   "t": 1767.743
-  },
-  {
-   "type": "glitch",
-   "t": 1773.039,
-   "kind": "telegram"
-  },
-  {
-   "type": "mission_finish",
-   "t": 1829.949
-  },
-  {
-   "type": "mission_finish",
-   "t": 1892.711
-  },
-  {
-   "type": "mission_finish",
-   "t": 1951.352
-  },
-  {
-   "type": "mission_finish",
-   "t": 2010.146
-  },
-  {
-   "type": "trending",
-   "t": 2033.038,
-   "topic": "olympiacos vs aek | heated rivalry season 2"
-  },
-  {
-   "type": "mission_finish",
-   "t": 2073.46
-  },
-  {
-   "type": "mission_finish",
-   "t": 2130.342
-  },
-  {
-   "type": "mission_finish",
-   "t": 2190.24
-  },
-  {
-   "type": "crash",
-   "t": 2212.566
-  },
-  {
-   "type": "mission_finish",
-   "t": 2255.223
-  },
-  {
-   "type": "crash",
-   "t": 2305.938
-  },
-  {
-   "type": "mission_finish",
-   "t": 2322.64
-  },
-  {
-   "type": "glitch",
-   "t": 2342.036,
-   "kind": "map"
-  },
-  {
-   "type": "mission_finish",
-   "t": 2382.925
+   "t": 3348.439
   },
   {
    "type": "game",
-   "t": 2418.929,
-   "name": "treasure"
+   "t": 3629.719,
+   "name": "cricket"
   },
   {
-   "type": "clue",
-   "t": 2434.519
-  },
-  {
-   "type": "clue",
-   "t": 2453.881
-  },
-  {
-   "type": "clue",
-   "t": 2483.832
-  },
-  {
-   "type": "mission_finish",
-   "t": 2502.015
-  },
-  {
-   "type": "clue",
-   "t": 2525.446
-  },
-  {
-   "type": "clue",
-   "t": 2551.039
-  },
-  {
-   "type": "clue",
-   "t": 2567.193
-  },
-  {
-   "type": "mission_finish",
-   "t": 2585.678
-  },
-  {
-   "type": "clue",
-   "t": 2618.471
-  },
-  {
-   "type": "clue",
-   "t": 2631.316
-  },
-  {
-   "type": "clue",
-   "t": 2641.566
-  },
-  {
-   "type": "mission_finish",
-   "t": 2659.903
-  },
-  {
-   "type": "clue",
-   "t": 2682.035
-  },
-  {
-   "type": "clue",
-   "t": 2694.614
-  },
-  {
-   "type": "clue",
-   "t": 2708.978
-  },
-  {
-   "type": "mission_finish",
-   "t": 2734.718
-  },
-  {
-   "type": "clue",
-   "t": 2758.799
-  },
-  {
-   "type": "clue",
-   "t": 2781.967
-  },
-  {
-   "type": "clue",
-   "t": 2798.041
-  },
-  {
-   "type": "mission_finish",
-   "t": 2825.431
-  },
-  {
-   "type": "clue",
-   "t": 2845.113
-  },
-  {
-   "type": "clue",
-   "t": 2861.679
-  },
-  {
-   "type": "clue",
-   "t": 2880.243
-  },
-  {
-   "type": "mission_finish",
-   "t": 2909.845
-  },
-  {
-   "type": "clue",
-   "t": 2922.676
-  },
-  {
-   "type": "clue",
-   "t": 2948.73
-  },
-  {
-   "type": "clue",
-   "t": 2963.876
-  },
-  {
-   "type": "mission_finish",
-   "t": 3000.523
-  },
-  {
-   "type": "clue",
-   "t": 3037.909
-  },
-  {
-   "type": "glitch",
-   "t": 3049.034,
-   "kind": "glitchscreen"
-  },
-  {
-   "type": "clue",
-   "t": 3061.424
-  },
-  {
-   "type": "clue",
-   "t": 3076.924
-  },
-  {
-   "type": "mission_finish",
-   "t": 3093.882
-  },
-  {
-   "type": "clue",
-   "t": 3123.046
-  },
-  {
-   "type": "clue",
-   "t": 3150.836
-  },
-  {
-   "type": "clue",
-   "t": 3172.151
-  },
-  {
-   "type": "mission_finish",
-   "t": 3189.566
-  },
-  {
-   "type": "clue",
-   "t": 3218.384
-  },
-  {
-   "type": "clue",
-   "t": 3240.613
-  },
-  {
-   "type": "clue",
-   "t": 3251.297
-  },
-  {
-   "type": "mission_finish",
-   "t": 3283.911
-  },
-  {
-   "type": "clue",
-   "t": 3301.128
-  },
-  {
-   "type": "clue",
-   "t": 3321.603
-  },
-  {
-   "type": "clue",
-   "t": 3336.265
-  },
-  {
-   "type": "glitch",
-   "t": 3340.015,
-   "kind": "desktop"
-  },
-  {
-   "type": "mission_finish",
-   "t": 3356.664
-  },
-  {
-   "type": "clue",
-   "t": 3381.39
-  },
-  {
-   "type": "clue",
-   "t": 3411.272
-  },
-  {
-   "type": "clue",
-   "t": 3435.755
-  },
-  {
-   "type": "mission_finish",
-   "t": 3463.864
-  },
-  {
-   "type": "clue",
-   "t": 3490.339
+   "type": "six",
+   "t": 3636.038
   },
   {
    "type": "trending",
-   "t": 3514.009,
-   "topic": "heated rivalry season 2 | iPhone 20 Pro: Three new features coming next year"
+   "t": 3725.005,
+   "topic": "harry potter series voldemort actor | 2027 QD-OLED monitor panels to hit up to 5K or 1100Hz"
   },
   {
-   "type": "clue",
-   "t": 3514.206
+   "type": "four",
+   "t": 3731.865
   },
   {
-   "type": "clue",
-   "t": 3525.953
+   "type": "four",
+   "t": 3761.479
   },
   {
-   "type": "mission_finish",
-   "t": 3542.919
+   "type": "six",
+   "t": 3782.172
   },
   {
-   "type": "clue",
-   "t": 3583.884
-  },
-  {
-   "type": "clue",
-   "t": 3611.732
-  },
-  {
-   "type": "clue",
-   "t": 3623.798
+   "type": "six",
+   "t": 3798.55
   },
   {
    "type": "mission_finish",
-   "t": 3639.574
+   "t": 3798.554
   },
   {
-   "type": "clue",
-   "t": 3660.023
+   "type": "six",
+   "t": 3819.26
+  },
+  {
+   "type": "wicket",
+   "t": 3857.513
+  },
+  {
+   "type": "four",
+   "t": 3869.747
+  },
+  {
+   "type": "four",
+   "t": 3899.503
+  },
+  {
+   "type": "six",
+   "t": 3943.501
+  },
+  {
+   "type": "four",
+   "t": 3955.893
+  },
+  {
+   "type": "wicket",
+   "t": 3962.206
+  },
+  {
+   "type": "wicket",
+   "t": 3968.596
+  },
+  {
+   "type": "six",
+   "t": 3978.577
+  },
+  {
+   "type": "four",
+   "t": 4018.852
+  },
+  {
+   "type": "wicket",
+   "t": 4025.223
+  },
+  {
+   "type": "six",
+   "t": 4035.002
+  },
+  {
+   "type": "four",
+   "t": 4047.238
+  },
+  {
+   "type": "four",
+   "t": 4066.133
+  },
+  {
+   "type": "four",
+   "t": 4089.035
+  },
+  {
+   "type": "wicket",
+   "t": 4095.461
+  },
+  {
+   "type": "mission_finish",
+   "t": 4158.001
   },
   {
    "type": "glitch",
-   "t": 3665.007,
-   "kind": "comments"
-  },
-  {
-   "type": "clue",
-   "t": 3677.58
-  },
-  {
-   "type": "clue",
-   "t": 3690.319
-  },
-  {
-   "type": "mission_finish",
-   "t": 3715.893
-  },
-  {
-   "type": "clue",
-   "t": 3751.851
-  },
-  {
-   "type": "clue",
-   "t": 3768.993
-  },
-  {
-   "type": "clue",
-   "t": 3780.608
-  },
-  {
-   "type": "mission_finish",
-   "t": 3796.133
-  },
-  {
-   "type": "clue",
-   "t": 3816.853
-  },
-  {
-   "type": "clue",
-   "t": 3830.407
-  },
-  {
-   "type": "clue",
-   "t": 3841.095
-  },
-  {
-   "type": "mission_finish",
-   "t": 3865.158
-  },
-  {
-   "type": "clue",
-   "t": 3895.29
-  },
-  {
-   "type": "clue",
-   "t": 3905.69
-  },
-  {
-   "type": "clue",
-   "t": 3937.269
-  },
-  {
-   "type": "mission_finish",
-   "t": 3966.135
-  },
-  {
-   "type": "clue",
-   "t": 3982.863
-  },
-  {
-   "type": "clue",
-   "t": 4000.991
-  },
-  {
-   "type": "clue",
-   "t": 4017.927
-  },
-  {
-   "type": "mission_finish",
-   "t": 4043.631
-  },
-  {
-   "type": "clue",
-   "t": 4077.264
-  },
-  {
-   "type": "clue",
-   "t": 4087.948
-  },
-  {
-   "type": "clue",
-   "t": 4097.996
-  },
-  {
-   "type": "mission_finish",
-   "t": 4116.851
-  },
-  {
-   "type": "clue",
-   "t": 4153.371
-  },
-  {
-   "type": "clue",
-   "t": 4174.531
-  },
-  {
-   "type": "clue",
-   "t": 4193.199
-  },
-  {
-   "type": "mission_finish",
-   "t": 4215.403
-  },
-  {
-   "type": "clue",
-   "t": 4241.158
-  },
-  {
-   "type": "clue",
-   "t": 4252.818
-  },
-  {
-   "type": "clue",
-   "t": 4266.575
-  },
-  {
-   "type": "mission_finish",
-   "t": 4295.09
-  },
-  {
-   "type": "clue",
-   "t": 4317.889
-  },
-  {
-   "type": "clue",
-   "t": 4333.326
-  },
-  {
-   "type": "clue",
-   "t": 4353.394
-  },
-  {
-   "type": "mission_finish",
-   "t": 4381.454
-  },
-  {
-   "type": "glitch",
-   "t": 4389.003,
+   "t": 4178.016,
    "kind": "settings"
   },
   {
-   "type": "clue",
-   "t": 4414.57
+   "type": "four",
+   "t": 4207.898
   },
   {
-   "type": "clue",
-   "t": 4423.433
+   "type": "wicket",
+   "t": 4226.738
   },
   {
-   "type": "clue",
-   "t": 4437.616
+   "type": "six",
+   "t": 4237.955
   },
   {
-   "type": "mission_finish",
-   "t": 4457.648
+   "type": "four",
+   "t": 4250.363
   },
   {
-   "type": "clue",
-   "t": 4474.838
+   "type": "six",
+   "t": 4281.729
   },
   {
-   "type": "game",
-   "t": 4487.801,
-   "name": "taxi"
+   "type": "four",
+   "t": 4294.13
   },
   {
-   "type": "mission_finish",
-   "t": 4545.779
+   "type": "six",
+   "t": 4304.109
   },
   {
-   "type": "mission_finish",
-   "t": 4604.667
+   "type": "four",
+   "t": 4338.242
   },
   {
-   "type": "crash",
-   "t": 4653.195
+   "type": "four",
+   "t": 4363.541
   },
   {
-   "type": "mission_finish",
-   "t": 4667.191
-  },
-  {
-   "type": "mission_finish",
-   "t": 4726.411
-  },
-  {
-   "type": "crash",
-   "t": 4772.169
+   "type": "four",
+   "t": 4382.305
   },
   {
    "type": "mission_finish",
-   "t": 4787.503
+   "t": 4382.306
+  },
+  {
+   "type": "four",
+   "t": 4401.394
+  },
+  {
+   "type": "six",
+   "t": 4433.32
+  },
+  {
+   "type": "six",
+   "t": 4453.387
+  },
+  {
+   "type": "four",
+   "t": 4465.667
+  },
+  {
+   "type": "six",
+   "t": 4492.84
+  },
+  {
+   "type": "four",
+   "t": 4505.186
   },
   {
    "type": "mission_finish",
-   "t": 4846.276
+   "t": 4515.832
+  },
+  {
+   "type": "four",
+   "t": 4534.876
+  },
+  {
+   "type": "four",
+   "t": 4593.17
+  },
+  {
+   "type": "six",
+   "t": 4671.782
+  },
+  {
+   "type": "four",
+   "t": 4752.993
+  },
+  {
+   "type": "wicket",
+   "t": 4759.359
+  },
+  {
+   "type": "four",
+   "t": 4788.693
   },
   {
    "type": "mission_finish",
-   "t": 4906.541
+   "t": 4798.404
+  },
+  {
+   "type": "six",
+   "t": 4798.404
+  },
+  {
+   "type": "four",
+   "t": 4810.74
+  },
+  {
+   "type": "four",
+   "t": 4823.206
+  },
+  {
+   "type": "four",
+   "t": 4835.645
+  },
+  {
+   "type": "wicket",
+   "t": 4863.768
+  },
+  {
+   "type": "wicket",
+   "t": 4908.669
+  },
+  {
+   "type": "wicket",
+   "t": 4915.192
+  },
+  {
+   "type": "wicket",
+   "t": 4939.042
+  },
+  {
+   "type": "four",
+   "t": 4951.373
+  },
+  {
+   "type": "six",
+   "t": 4967.682
+  },
+  {
+   "type": "four",
+   "t": 4980.149
   },
   {
    "type": "mission_finish",
-   "t": 4970.363
-  },
-  {
-   "type": "mission_finish",
-   "t": 5036.21
-  },
-  {
-   "type": "crash",
-   "t": 5083.643
-  },
-  {
-   "type": "mission_finish",
-   "t": 5098.233
-  },
-  {
-   "type": "crash",
-   "t": 5152.22
-  },
-  {
-   "type": "mission_finish",
-   "t": 5163.907
-  },
-  {
-   "type": "mission_finish",
-   "t": 5223.994
+   "t": 5102.981
   },
   {
    "type": "glitch",
-   "t": 5249.057,
-   "kind": "desktop"
+   "t": 5125.034,
+   "kind": "notify"
   },
   {
-   "type": "crash",
-   "t": 5275.07
+   "type": "wicket",
+   "t": 5126.764
   },
   {
-   "type": "mission_finish",
-   "t": 5289.498
+   "type": "wicket",
+   "t": 5160.792
   },
   {
-   "type": "mission_finish",
-   "t": 5351.483
+   "type": "four",
+   "t": 5246.174
   },
   {
-   "type": "crash",
-   "t": 5401.761
+   "type": "wicket",
+   "t": 5262.981
   },
   {
-   "type": "mission_finish",
-   "t": 5416.594
+   "type": "four",
+   "t": 5275.339
   },
   {
-   "type": "mission_finish",
-   "t": 5479.365
+   "type": "six",
+   "t": 5337.186
   },
   {
-   "type": "trending",
-   "t": 5503.014,
-   "topic": "iPhone 20 Pro: Three new features coming next year | olympiacos vs aek"
+   "type": "wicket",
+   "t": 5343.606
   },
   {
-   "type": "crash",
-   "t": 5532.083
+   "type": "four",
+   "t": 5362.716
   },
   {
-   "type": "mission_finish",
-   "t": 5538.338
+   "type": "wicket",
+   "t": 5375.559
   },
   {
-   "type": "crash",
-   "t": 5585.388
+   "type": "four",
+   "t": 5419.737
   },
   {
-   "type": "mission_finish",
-   "t": 5598.89
+   "type": "wicket",
+   "t": 5486.802
   },
   {
-   "type": "mission_finish",
-   "t": 5658.259
+   "type": "six",
+   "t": 5507.682
   },
   {
-   "type": "crash",
-   "t": 5675.976
+   "type": "six",
+   "t": 5528.37
   },
   {
-   "type": "mission_finish",
-   "t": 5723.017
+   "type": "wicket",
+   "t": 5534.678
   },
   {
-   "type": "mission_finish",
-   "t": 5781.164
-  },
-  {
-   "type": "mission_finish",
-   "t": 5843.593
-  },
-  {
-   "type": "mission_finish",
-   "t": 5902.514
-  },
-  {
-   "type": "mission_finish",
-   "t": 5961.125
-  },
-  {
-   "type": "mission_finish",
-   "t": 6024.222
-  },
-  {
-   "type": "crash",
-   "t": 6081.567
-  },
-  {
-   "type": "mission_finish",
-   "t": 6088.333
-  },
-  {
-   "type": "mission_finish",
-   "t": 6150.935
-  },
-  {
-   "type": "mission_finish",
-   "t": 6214.881
-  },
-  {
-   "type": "mission_finish",
-   "t": 6276.147
-  },
-  {
-   "type": "mission_finish",
-   "t": 6336.21
-  },
-  {
-   "type": "glitch",
-   "t": 6370.003,
-   "kind": "comments"
-  },
-  {
-   "type": "mission_finish",
-   "t": 6396.326
-  },
-  {
-   "type": "mission_finish",
-   "t": 6458.022
-  },
-  {
-   "type": "crash",
-   "t": 6513.166
-  },
-  {
-   "type": "mission_finish",
-   "t": 6521.331
-  },
-  {
-   "type": "mission_finish",
-   "t": 6580.632
-  },
-  {
-   "type": "crash",
-   "t": 6630.722
-  },
-  {
-   "type": "crash",
-   "t": 6631.771
-  },
-  {
-   "type": "mission_finish",
-   "t": 6645.235
-  },
-  {
-   "type": "crash",
-   "t": 6694.026
-  },
-  {
-   "type": "mission_finish",
-   "t": 6708.849
-  },
-  {
-   "type": "mission_finish",
-   "t": 6770.884
-  },
-  {
-   "type": "crash",
-   "t": 6786.422
-  },
-  {
-   "type": "mission_finish",
-   "t": 6836.428
+   "type": "four",
+   "t": 5553.584
   },
   {
    "type": "outro",
-   "t": 6882.519
+   "t": 5562.535
   },
   {
    "type": "end",
-   "t": 6900.308
+   "t": 5580.268
   }
  ]
 }
